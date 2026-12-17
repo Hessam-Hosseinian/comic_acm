@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title id="page-title">سه سنگ · صفحه‌ی ۱</title>
+  <desc id="page-description">چهار قاب. در ردیف دوم اول نمای آفرینش در سمت راست، بعد نمای زندگی در سمت چپ را بخوانید.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Create the finished INKED ILLUSTRATION PLATE for page 1 of "The Three Stones", a Persian right-to-left LEGO-minifigure comic. Image 1 is the project's definitive character design and comic rendering reference: use ONLY Life (first, mature woman, wine-crimson hair + red/gold robe, grave poker face) and Creation (third, young man, swept orange hair + cream/gold robe with gold trim); keep recognizable costumes, characteristic faces and classic flat rigid toy anatomy, LEGO open C-shaped claws. Image 2 is the exact faceted gemstone shape reference: red asymmetrical curved piece with a notch, yellow three-pronged branch with lower stem. The blue stone is only suggested by a single distant point of light. Draw an original page for the following scene, not a model sheet. 
+2:3 portrait COMIC PAGE, with a precise three-tier / four-panel composition, narrow warm white gutters and thin black outlines (not thick decorative bars). Outer margin about 4% left/right and 3.5% top/bottom. Tier 1 (y 4–29%): one entire width rectangular panel. Tier 2 (y 30–63%): exactly two close-ups separated by one vertical gutter, Creation's panel on the RIGHT occupying 55% of the row and Life's on the LEFT occupying 45%. Tier 3 (y 64–96%): one entire width rectangular panel with a slower, quieter wide shot. No other divisions. Important: blank spaces within the drawn environment for later speech-balloon lettering, but do not draw actual balloons, text, letters, labels, title or numbers.
+Panel 1, top wide: dramatic low panoramic establishing shot in a fractured celestial temple floating above layers of clouds, unmistakable block-built masonry with exposed studs. Life kneels at right-center, clutches red stone in her C-claw, her face marked by two light surface scratches and grief, looks toward Creation. Creation lies to the left along the floor beneath fallen LEGO masonry, torn gold robe, yellow branch-stone beside his C-claw on the floor, no yellow pendant. Keep their faces and stones predominantly below the upper quarter of this panel, leave usable empty smoky space high at far right and high left (will place two balloons there). The broad sky and ruins establish geography.
+Panel 2, MIDDLE RIGHT: medium-tight low close-up of Creation in exact same condition and clothes, orange head in the right-middle of his own panel, gaze diagonally left through the ruined temple toward distant clouds, tired eyes. Frame his face below upper quarter, keep generous negative space on the top and lower left for three small balloons. Gold/ochre against slate shadow.
+Panel 3, MIDDLE LEFT: close-up of Life with long wine-crimson hair, looking downward, unable to meet his eyes, restrained sorrow and a couple of faint scratches on cheek. Keep her expressive face below top quarter. At bottom right of this panel, Creation's gold-sleeved LEGO claw relaxes at the edge of frame; it belongs to him, not her. Keep some upper space and lower edge free for later balloons.
+Panel 4, bottom wide, entirely silent: reverse wider view of the same ruined temple; Life kneels beside motionless Creation, now holding the distinctive red piece in one claw and the distinctive yellow three-pronged piece in the other, slightly bowed in quiet grief. Only these two stones, no duplicates. On the far horizon, framed through a broken masonry arch, a tiny cold blue light on a distant floating celestial island, atmospheric blue-gray depth, drifting thin clouds and readable silhouette. No action pose.
+Art direction across all four panels: The reference is bold 2D hand-inked graphic novel linework, flat color and clearly visible organized Ben-Day halftone especially in shadow, not plastic 3D rendering. Deep blue-violet and charcoal masonry with pale cloudy sky, gold and red accents, all cinematic but readable with firm graphic blacks. Understated serious emotions on familiar yellow faces. Keep the solid toy anatomy and clean outlines. No blood/gore or realism. Zero lettering or captions anywhere. This is interior story page art, with no designer annotations.
+  </metadata>
+  <style>
+    #lettering path { fill: #fffdf5; stroke: #17202b; stroke-width: 2; stroke-linejoin: round; }
+    #lettering text { fill: #17202b; font-family: Vazirmatn, Noto Sans Arabic, sans-serif; font-size: 17px; font-weight: 600; }
+  </style>
+
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.6)">
+  <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+    <image width="800" height="1200" href="art.png" xlink:href="art.png"/>
+  </g>
+  <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی"
+     direction="rtl" text-anchor="middle">
+    <g id="creation-1">
+      <path d="M 221.7,147.9 A 125,38 0 1 1 278.0,145.2 Q 278.0,163.8 278.0,201.0 Q 240.5,165.6 221.7,147.9 Z"/>
+      <text x="231" y="106.5">بعد از… همه‌ی چیزهایی</text>
+      <text x="231" y="125.5">که با هم ساختیم…؟</text>
+    </g>
+    <g id="life-1">
+      <path d="M 562.5,193.2 A 116,28 0 1 1 600.6,202.0 Q 584.4,203.0 552.0,205.0 Q 559.0,197.1 562.5,193.2 Z"/>
+      <text x="660" y="184">از تو خواستم کمکم کنی.</text>
+    </g>
+    <g id="creation-2">
+      <path d="M 640.1,441.0 A 120,27 0 1 1 694.0,438.8 Q 692.0,448.2 688.0,467.0 Q 656.1,449.6 640.1,441.0 Z"/>
+      <text x="647" y="420">اونا… خودشون ازت خواستن؟</text>
+    </g>
+    <g id="life-off-2">
+      <path d="M 389.5,498.5 A 105,37 0 1 1 421.2,511.2 Q 401.8,513.4 363.0,518.0 Q 380.7,505.0 389.5,498.5 Z"/>
+      <text x="482" y="477.5">هر روز التماس می‌کنن</text>
+      <text x="482" y="496.5">که بهشون رحم کنم.</text>
+    </g>
+    <g id="creation-3">
+      <path d="M 521.2,605.1 A 90,37 0 1 1 549.1,583.3 Q 561.0,590.5 585.0,605.0 Q 542.4,605.1 521.2,605.1 Z"/>
+      <text x="460" y="574.5">این… چیزی نبود</text>
+      <text x="460" y="593.5">که پرسیدم.</text>
+    </g>
+    <g id="life-3">
+      <path d="M 146.3,440.4 A 138,31 0 1 1 209.0,441.7 Q 192.7,455.8 160.0,484.0 Q 150.9,454.9 146.3,440.4 Z"/>
+      <text x="190" y="417">دیگه نمی‌تونم مرگشون رو تماشا کنم.</text>
+    </g>
+    <g id="creation-off-3">
+      <path d="M 293.7,715.4 A 84,36 0 1 1 323.4,705.0 Q 330.9,713.4 346.0,730.0 Q 311.1,720.3 293.7,715.4 Z"/>
+      <text x="257" y="679.5">کاش… به‌جاش</text>
+      <text x="257" y="698.5">به اونا ایمان داشتی.</text>
+    </g>
+  </g>
+  </g>
+</svg>

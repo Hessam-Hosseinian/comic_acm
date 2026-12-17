@@ -20,7 +20,7 @@
 ## شیت مرجع
 کاراکترها به ترتیب `LIFE / WISDOM / CREATION / FARMER 1 / FARMER 2 / FARMER 3` در یک ردیف با زمینهٔ عاجی، دانه‌های کمیکی نارنجی و خطوط رنگیِ کوتاه زیر نام‌ها هستند.
 
-نسخهٔ تاریخی: [style-reference.png](style-reference.png) و [character-lineup-v01.png](characters/character-lineup-v01.png). مشخصات جاری: [characters/DESIGN_SYSTEM.md](characters/DESIGN_SYSTEM.md)، پرونده‌های هر شخصیت در [characters](characters/README.md) و [stones/STONES.md](stones/STONES.md). نسخهٔ جدید باید بر اساس مشخصات v02 و اصلاحات پس از تصویر آخر ساخته شود.
+برای ظاهر شخصیت‌ها به [شیت شخصیت‌ها، نسخهٔ ۰۲](characters/character-lineup-v02.png) و برای ظاهر سنگ‌های متصل و جدا به [شیت سه سنگ، نسخهٔ ۰۲](stones/gemstone-design-sheet-v02.png) مراجعه کنید. جزئیات طرح در [راهنمای شخصیت‌ها](characters/README.md) و [راهنمای سنگ‌ها](stones/STONES.md) آمده است. [تصویر مرجع اولیهٔ سبک](style-reference.png) نمونهٔ پیشین سبک کمیک است.
 
 ## Prompt پایه
 ```text

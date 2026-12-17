@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · آنچه از خودشان ساختند</title>
+  <desc>صفحه‌ی 16 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 16. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 6 frames and 5 tiers, with these numbers of frames from top to bottom: 2, 1, 1, 1, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Small tender beginning to jubilant but grounded color finale, echo the central emblem of first union, no magic. Largest final panel edge to edge at bottom. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Mortal Life, same crimson hair but simple peasant clothes and no cape, side view shares food with stray cat in earlier alley.
+2. Three farmers stand at modest memorial, original stones assembled inside glass, villagers with food and flowers.
+3. Later generation teams of three solve problems together at same festival beneath emblem.
+4. Narrow silent close view of drifting clouds.
+5. Present-day LEGO contest hall. Three players share one computer, another gestures at the display, show the front of a monitor with a large blank light screen (lettering added later), a volunteer holding a balloon, no banners or logos.
+6. Largest final image: same three modern players and cheering teams, holding a non-magical trophy shaped and colored EXACTLY like original three interlocking pieces, no energy beams.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .effect { paint-order:stroke; stroke:#fffdf5; stroke-width:5; stroke-linejoin:round; font-weight:800; }
+    #lettering .verdict { fill:#145638; font-weight:750; }
+    #lettering .speech, #lettering .caption { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .caption { fill:#fff4db; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs><image id="native-art" width="1024" height="1536" href="art.png" xlink:href="art.png"/><clipPath id="window-1"><rect x="10" y="1101" width="1004" height="426"/></clipPath></defs><use href="#native-art" xlink:href="#native-art"/><rect x="10" y="1101" width="1004" height="426" fill="#fffdf5"/><g clip-path="url(#window-1)"><use href="#native-art" xlink:href="#native-art" transform="translate(-289.8066 -318.5710) scale(1.287009)"/></g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-5-verdict">
+        <text class="verdict" x="641.0" y="983.0" font-size="29">پذیرفته شد</text>
+      </g>
+    </g>
+  </g>
+</svg>

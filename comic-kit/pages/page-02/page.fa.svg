@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · در آغاز</title>
+  <desc>صفحه‌ی 2 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 2. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 8 frames and 5 tiers, with these numbers of frames from top to bottom: 1, 2, 1, 1, 3. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Primordial navy, first sunrise gold and warm ivory, triumphant central white light. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Three gods meet in a primeval dark starless space, Life right with red, Creation center with yellow, Wisdom left with blue on wooden staff. Show figures in lower half for these introduction captions.
+2. Thoughtful Wisdom with claw to beard.
+3. Creation builds a blank toy figure as Life grows a seedling and Wisdom watches.
+4. Largest: exact three stones interlock, three colored beams converge into one white point and divide into three white streams, one to each god; Wisdom staff empty.
+5. New world forests, hills and first toy people. Life right, Creation center, Wisdom left, all below three bubble spaces.
+6. Wisdom glances to his friends.
+7. Wisdom turns toward the joined stones.
+8. Close-up of Wisdom's claw starting to slide the single blue piece out; one subtle blue thread toward humanity.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="stone-edit-prompt">
+Use case: precise-object-edit. Image 1 is the exact 1024 x 1536 original comic page raster to edit. Image 2 is the official gemstone model sheet; use only the single FULLY ASSEMBLED interlocking emblem at the top as a strict shape and relative placement reference. Return the complete page in the same 2:3 aspect ratio, registration, dimensions if possible, with exactly the same framing and artwork. Perform only three small local corrections to gem silhouettes: 
+(1) Third horizontal tier, wide union panel, central crystal emblem near pixel 510,690. Replace the three current stones in situ with the exact joined three-stone badge from the top of reference 2. Maintain the existing central white flare and beams in front, the origin point, their direction and the existing golden burst. 
+(2) Bottom tier center panel, small floating emblem near pixel 603,1301 above the empty staff. Fit the three parts snugly into the single full reference badge, same apparent size and position, keep the rays.
+(3) Bottom tier left panel, large emblem near pixel 225,1342. Red stays lower right, blue lower left, yellow upper center. Close up the visible bands of empty space so the faces of the red and blue notched stones and yellow stem touch along all internal edges in the exact reference geometry. Wisdom's visible yellow claw is gripping the ONE blue stone at the instant before sliding it out, with the blue stone still fully seated in the emblem in this frame, and the subtle blue thread still going down to the little people. Keep the existing hand and blue sleeve, people and horizon in place. 
+Important shape rule all three positions: reproduce Reference 2's top composite silhouette where all three pieces lock together with only a narrow ink seam. The outside shape is one contiguous badge rather than three crystals with gold sky between them. The slender descending gold stem slots tightly into the complementary notches between the blue and red pieces, the lower red and blue shoulders meet, and neither stone is duplicated. Keep the same cel-shaded facets, dark ink edge and halftone look. Only the pictured stones, and strictly necessary immediate pixels around their old outline, may change. Leave panel dividers, white gutters, characters, faces, staff, costumes, facial details, interiors, scenery, crop and all other original art exactly preserved. The top tier, second tier, penultimate tier, and rightmost panel of the bottom tier must remain visually identical. Absolutely no text, lettering, balloons, banners, captions or added objects. This edit is a registration-sensitive touch-up, not a redraw or new version of the page layout.
+  </metadata>
+  <metadata id="continuity-edit-prompt">
+Use case: precise-object-edit. Image 1 is the exact current 1024×1536 unlettered comic art plate. Use image 2 to identify the three reference stone silhouettes. Make ONLY these small registered edits. Top panel: on Wisdom's existing wooden forked staff on the left around (219,75), add his ONE asymmetrical stepped blue stone seated in the fork. Place the one distinct, notched RED Life stone in Life's existing visible lower C-claw around (673,290), near her waist and to the left of her body as seen by the viewer, in contrast to Creation's gold necklace; keep mature Life's face, hair and red robe. These are introduction shots where each god's stone separately belongs to them. LARGE union panel, around (517,932), remove the small bright yellow three-pronged pendant hanging on Creation's chest: paint the matching cream robe and gold trim in its place. The only yellow stone in this large panel is the yellow piece at the top of the combined emblem; preserve the tightly interlocked emblem and existing three beams exactly. BOTTOM LEFT panel, around (217,1372), keep the blue part of the one interlocked emblem seated along its notched edges, and make the yellow C-claw visibly pull it outward to the left: a very short and narrow opening along part of just its seam, the lower tab still engaged, two short subtle leftward motion lines next to the claw, and the same thin blue thread toward humanity. Keep the red and yellow touching, no duplicated blue. This is the first instant of lifting the interlocked piece, no large gaps. Everything else in image 1, each face, character silhouette, backdrop, pose, crop, panel line and registered 2:3 dimensions must remain as-is. Authentic open LEGO C-claws, crisp outline and Ben-Day spots. No text. Return full page at exact registration.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .effect { paint-order:stroke; stroke:#fffdf5; stroke-width:5; stroke-linejoin:round; font-weight:800; }
+    #lettering .verdict { fill:#145638; font-weight:750; }
+    #lettering .speech, #lettering .caption { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .caption { fill:#fff4db; }
+    #lettering .god-name { font-weight:800; }
+    #lettering .life-name { fill:#a4263d; }
+    #lettering .creation-name { fill:#956000; }
+    #lettering .wisdom-name { fill:#1b5498; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <image id="continuity-art" width="1024" height="1536" href="art-continuity-v03.png" xlink:href="art-continuity-v03.png"/>
+        <filter id="soft-continuity-edges" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="continuity-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-continuity-edges)">
+            <rect x="169" y="26" width="112" height="112" rx="9"/>
+            <rect x="639" y="222" width="102" height="97" rx="9"/>
+            <rect x="477" y="886" width="87" height="74" rx="8"/>
+            <rect x="42" y="1307" width="108" height="66" rx="8"/>
+          </g>
+        </mask>
+        <image id="native-art" width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+        <clipPath id="window-1"><rect x="669" y="328" width="345" height="249"/></clipPath>
+        <clipPath id="window-2"><rect x="10" y="328" width="647" height="249"/></clipPath>
+        <clipPath id="stone-edit-panels">
+          <rect x="365" y="590" width="286" height="215"/>
+          <rect x="531" y="1250" width="146" height="116"/>
+          <rect x="74" y="1248" width="287" height="218"/>
+        </clipPath>
+        <filter id="soft-stone-edit-edges" x="-10%" y="-15%" width="120%" height="130%">
+          <feGaussianBlur stdDeviation="4"/>
+        </filter>
+        <mask id="stone-edit-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-stone-edit-edges)">
+            <rect x="378" y="586" width="260" height="208" rx="8"/>
+            <rect x="543" y="1256" width="122" height="100" rx="8"/>
+            <path d="M 164,1244 H 353 V 1455 H 106 L 87,1424 V 1349 L 129,1290 Z"/>
+          </g>
+        </mask>
+      </defs>
+      <use href="#native-art" xlink:href="#native-art"/>
+      <rect x="10" y="326" width="1004" height="254" fill="#fffdf5"/>
+      <g clip-path="url(#window-1)"><use href="#native-art" xlink:href="#native-art" transform="translate(659 0)"/></g>
+      <g clip-path="url(#window-2)"><use href="#native-art" xlink:href="#native-art" transform="translate(-357 0)"/></g>
+      <g id="stone-edit" inkscape:groupmode="layer" inkscape:label="اصلاح چفت سنگ‌ها" clip-path="url(#stone-edit-panels)" mask="url(#stone-edit-mask)">
+        <image width="1024" height="1536" href="art-stones-v02.png" xlink:href="art-stones-v02.png"/>
+      </g>
+      <use href="#continuity-art" xlink:href="#continuity-art" mask="url(#continuity-mask)"/>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-1-line-1">
+        <rect class="caption" x="453.0" y="31.0" width="531.0" height="41.1" rx="2"/>
+        <text x="718.5" y="58.9" font-size="23">خیلی پیش از جهان، خیلی پیش از زندگی… سه خدا بودن.</text>
+      </g>
+      <g id="panel-1-line-2">
+        <rect class="caption" x="759.2" y="232.8" width="183.0" height="41.1" rx="2"/>
+        <text x="850.7" y="260.7" font-size="23"><tspan class="god-name life-name">زندگی</tspan>. جرقه‌ی جان.</text>
+      </g>
+      <g id="panel-1-line-3">
+        <rect class="caption" x="375" y="281" width="274" height="33" rx="2"/>
+        <text x="512" y="304" font-size="20"><tspan class="god-name creation-name">آفرینش</tspan>. دستی که شکل می‌ده.</text>
+      </g>
+      <g id="panel-1-line-4">
+        <rect class="caption" x="54.8" y="232.8" width="237.0" height="41.1" rx="2"/>
+        <text x="173.3" y="260.7" font-size="23"><tspan class="god-name wisdom-name">خرد</tspan>. ذهنی که می‌فهمه.</text>
+      </g>
+      <g id="panel-2-line-1">
+        <path class="speech" d="M 870.4,385.3 A 48.5,22.0 0 1 1 895.6,388.0 Q 887.6,394.7 871.7,407.9 Q 870.8,392.8 870.4,385.3 Z"/>
+        <text x="894.0" y="373.4" font-size="23">هوم…</text>
+      </g>
+      <g id="panel-3-line-1">
+        <rect class="caption" x="198.6" y="344.0" width="398.0" height="41.1" rx="2"/>
+        <text x="397.6" y="371.9" font-size="23">با هم می‌خواستن زندگی رو به وجود بیارن.</text>
+      </g>
+      <g id="panel-4-line-1">
+        <rect class="caption" x="641" y="607" width="351" height="91" rx="2"/>
+        <text x="816.5" y="633" font-size="23">جدا از هم، توانشون محدود بود.</text>
+        <text x="816.5" y="660" font-size="23">اما با هم می‌تونستن قانون‌های</text>
+        <text x="816.5" y="687" font-size="23">هستی رو از نو بنویسن.</text>
+      </g>
+      <g id="panel-4-line-2">
+        <rect class="caption" x="114.0" y="599.0" width="309.0" height="41.1" rx="2"/>
+        <text x="268.5" y="626.9" font-size="23">هر خدا همه‌ی اون نیرو رو داشت.</text>
+      </g>
+      <g id="panel-5-line-1">
+        <path class="speech" d="M 657.7,1027.4 A 57,20 0 1 1 683.7,1027.5 Q 679.1,1041.3 670,1069 Q 661.8,1041.3 657.7,1027.4 Z"/>
+        <text x="671" y="1015" font-size="22">زنده‌ان!</text>
+      </g>
+      <g id="panel-5-line-2">
+        <path class="speech" d="M 496.0,1026.5 A 82,20 0 1 1 533.4,1026.5 Q 526.9,1042.7 514,1075 Q 502.0,1042.6 496.0,1026.5 Z"/>
+        <text x="515" y="1014" font-size="22">می‌تونن بسازن.</text>
+      </g>
+      <g id="panel-5-line-3">
+        <path class="speech" d="M 334.9,1052.8 A 96,20 0 1 1 378.5,1052.0 Q 375.0,1061.7 368,1081 Q 345.9,1062.2 334.9,1052.8 Z"/>
+        <text x="349" y="1040" font-size="22">می‌تونن یاد بگیرن.</text>
+      </g>
+    </g>
+  </g>
+</svg>

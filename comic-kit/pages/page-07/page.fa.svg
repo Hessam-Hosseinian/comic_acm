@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · بهای دلسوزی</title>
+  <desc>صفحه‌ی 7 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 7. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 8 frames and 5 tiers, with these numbers of frames from top to bottom: 2, 1, 2, 2, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Same library and living tree planter, pulsing red roots, golden light, drifting dust and slate-blue rubble, entirely non-graphic. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Life tests a cage bar, follows a floor-crack to living roots, Wisdom outside has yellow and his blue staff.
+2. Close on red faceted stone and growing existing roots, LEGO floor pieces lift.
+3. Roots wrench open cage and shift pillar, Life pushes through, ceiling slab loosens.
+4. Loose toy masonry slab begins to fall, Life unaware and Wisdom notices.
+5. Wisdom chooses to catch and steer falling LEGO slab aside with golden light, still holds blue staff.
+6. The yellow stone passes from Wisdom's claw to Life's empty claw; her other one still holds red, Wisdom retains blue staff.
+7. Toy rubble crashes, more of the ceiling collapses near Wisdom as Life turns alarmed.
+8. Large dusty aftermath: Life frozen with red and yellow, Wisdom partly obscured by toy rubble, blue-tipped staff visible alongside.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="stone-edit-prompt">
+Use case: precise-object-edit. Image 1 is the exact original unlettered comic art raster, 1024×1536 portrait, eight raw LEGO comic panels in five rows. Image 2 is the matching stone design sheet. Use its LOWER ROW three individual forms as strict silhouettes and facets. Make a registered local retouch of the indicated stones. Keep the original panel boundaries, layout, poses, poses of faces, stage geometry, glow lines, textures and black outlines. Match the precise reference shape, not just colors:
+BLUE Wisdom stone is the broad asymmetric blue L with a rounded high left lobe, a stepped/notched RIGHT side, and a flat short bottom. RED Life stone is a distinct broad curved right bulge with a stepped hook-shaped notch cut out of its left edge and a narrow flat foot. YELLOW Creation stone is the yellow THREE-pronged branch/crown with a long thin central stem below. Never substitute a generic polygon, upright diamond, disc or cross. Fit the toy claw or wooden fork around each stone.
+Pixel positions in the ORIGINAL RAW source (do not rearrange panels):
+1. TOP LEFT x232,y256: Life is testing the cage bar with her upper empty hand, preserve that. If red is visible, her lower claw near the floor holds the single red reference piece, which remains hers. TOP RIGHT: replace the yellow in Wisdom's hand around (800,188) and the blue in his staff (944,55) with their reference shapes.
+2. SECOND full-width tier: replace the prominent red stone among the glowing roots around (545,466); the complex halo and the roots should remain and frame a very readable wide curved-right silhouette with its left notch.
+3. THIRD tier RIGHT, red in Life's claw (662,840), blue at the tip of Wisdom's wooden staff (973,724). Keep their places and the falling block. The third tier LEFT giant-root escape drawing remains as it was.
+4. FOURTH tier LEFT: blue on Wisdom's staff (447,982) and the one yellow three-pronged stone in the raised claw at (242,1027) catching the suspended slab, keep existing yellow rays. FOURTH tier RIGHT: blue staff (536,940), red in Life's far hand (920,1099), and let Life's other extending claw at around (789,1090) catch the single yellow three-pronged stone. The old yellow at (726,1070) should no longer remain in Wisdom's claw; one stone is passed, not duplicated. Keep both recognizable hands as one-piece molded LEGO C-shaped grips. 
+5. BOTTOM wide panel: blue at Wisdom's staff (289,1374) in the debris, red (673,1410) and yellow (737,1387) in Life's respective yellow claws. Keep her shocked, unvictorious expression, and Wisdom partly under toy debris. 
+Preserve each untouched panel, characters and silhouette, all margins, cropping, and positions. The result will be used to replace only small areas of the previous image. Do not add lettering, balloons, speech, captions, sound effects, borders, new scenes, or new objects except the specified stones. No injury detail or blood, purely stylized toy fantasy.
+  </metadata>
+  <metadata id="continuity-edit-prompt">
+Use case: precise-object-edit. Image 1 is the exact current unlettered portrait 1024×1536 LEGO comic art plate. Image 2 is the gemstone reference. Only make TWO new continuity edits on the full page. Use upper row RIGHT raw panel (x520–1012, y12–309) as a NEW close action shot, replacing its old picture completely but keeping its same panel outline. Show the instant of the SECOND roof collapse, with visible cause AND effect. A long gray studded slab slides across from the lower left and has JUST hit the foot of the ALREADY CRACKED square stone support column near center-left (around global x685,y177); clearly show touching edges and grit, not two unrelated piles. Above and to the right, a DIFFERENT chunk is visibly detaching overhead and tumbling down toward Wisdom (white braid, blue-gold robe) around x853,y202; he twists with his still-blue-tipped wooden staff, in the instant BEFORE getting buried. His face should read startled; he is still standing, not beneath a pile. Keep a little clear dust/sky at upper left to place the sound later. Match the same ruined library, arches, pillar, gray-blue palette and halftone as the bottom original aftermath. No blood, not graphic, only original fictional toy imagery. If Life is included only as distant figure, preserve her red and yellow exact stones, never add extra. Keep the BOTTOM wide aftermath of Life with red and yellow and Wisdom already pinned EXACTLY unchanged so it remains a distinctly later shot. Small secondary edit on the FOURTH RAW ROW RIGHT panel, near background (750,940): far BEHIND the original handover figures, allow the first gray slab halted by Wisdom earlier to be seen already passing safely toward the left base of that same cracked support. It must not overlap anyone's head or the three stones, and Life keeps the gold in hand, red in her other hand, Wisdom's blue on staff. Keep all other panels, artwork, camera and exterior completely registered. No letters, no sound effect text, no speech balloons. Return full 1024×1536 portrait.
+  </metadata>
+  <style>
+    .panel-border { fill:none; stroke:#17202b; stroke-width:4; stroke-linejoin:round; }
+    #lettering .shout { fill:#fffdf5; stroke:#17202b; stroke-width:8; stroke-linejoin:round; }
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:800; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <image id="continuity-art" width="1024" height="1536" href="art-continuity-v03.png" xlink:href="art-continuity-v03.png"/>
+        <filter id="soft-continuity-edges" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="continuity-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-continuity-edges)">
+            <rect x="666" y="959" width="162" height="94" rx="9"/>
+          </g>
+        </mask>
+        <image id="stone-revision" width="1024" height="1536" href="art-stones-v02.png" xlink:href="art-stones-v02.png"/>
+        <filter id="soft-local-edit-edges" x="-8%" y="-6%" width="116%" height="112%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="stone-edit-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-local-edit-edges)">
+            <rect x="207" y="231" width="89" height="78" rx="8"/>
+            <rect x="478" y="400" width="139" height="146" rx="9"/>
+            <rect x="936" y="693" width="77" height="83" rx="9"/>
+            <rect x="617" y="799" width="92" height="93" rx="9"/>
+            <rect x="198" y="973" width="78" height="94" rx="9"/>
+            <rect x="402" y="940" width="82" height="88" rx="9"/>
+            <rect x="495" y="901" width="89" height="85" rx="9"/>
+            <rect x="645" y="1024" width="169" height="125" rx="10"/>
+            <rect x="874" y="1058" width="84" height="107" rx="9"/>
+            <rect x="246" y="1334" width="82" height="83" rx="9"/>
+            <rect x="627" y="1371" width="85" height="96" rx="9"/>
+            <rect x="704" y="1355" width="78" height="92" rx="9"/>
+          </g>
+        </mask>
+        <g id="native-art">
+          <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+          <use href="#stone-revision" xlink:href="#stone-revision" mask="url(#stone-edit-mask)"/>
+          <use href="#continuity-art" xlink:href="#continuity-art" mask="url(#continuity-mask)"/>
+        </g>
+        <path id="frame-1" d="M 452,12 H 1013 V 289 L 518,329 Z"/>
+        <clipPath id="crop-1"><use href="#frame-1" xlink:href="#frame-1"/></clipPath>
+        <path id="frame-2" d="M 11,12 H 436 L 502,330 L 11,305 Z"/>
+        <clipPath id="crop-2"><use href="#frame-2" xlink:href="#frame-2"/></clipPath>
+        <path id="frame-3" d="M 11,320 L 508,345 L 1013,305 V 584 L 11,601 Z"/>
+        <clipPath id="crop-3"><use href="#frame-3" xlink:href="#frame-3"/></clipPath>
+        <path id="frame-4" d="M 602,596 L 1013,590 V 882 L 540,909 Z"/>
+        <clipPath id="crop-4"><use href="#frame-4" xlink:href="#frame-4"/></clipPath>
+        <path id="frame-5" d="M 11,615 L 588,597 L 526,910 L 11,873 Z"/>
+        <clipPath id="crop-5"><use href="#frame-5" xlink:href="#frame-5"/></clipPath>
+        <path id="frame-6" d="M 498,924 L 1013,896 V 1166 L 566,1200 Z"/>
+        <clipPath id="crop-6"><use href="#frame-6" xlink:href="#frame-6"/></clipPath>
+        <path id="frame-7" d="M 11,889 L 483,924 L 550,1201 L 11,1174 Z"/>
+        <clipPath id="crop-7"><use href="#frame-7" xlink:href="#frame-7"/></clipPath>
+        <path id="frame-8" d="M 11,1191 L 556,1216 L 1013,1182 V 1523 H 11 Z"/>
+        <clipPath id="crop-8"><use href="#frame-8" xlink:href="#frame-8"/></clipPath>
+      </defs>
+      <g id="panel-1" inkscape:groupmode="layer" inkscape:label="۱ · چیزی زنده است">
+        <g clip-path="url(#crop-1)">
+          <svg x="452" y="12" width="561" height="317" viewBox="14 15 490 290" preserveAspectRatio="xMidYMax slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-1" xlink:href="#frame-1" class="panel-border"/>
+      </g>
+      <g id="panel-2" inkscape:groupmode="layer" inkscape:label="۲ · نیروی زندگی">
+        <g clip-path="url(#crop-2)">
+          <svg x="11" y="12" width="491" height="318" viewBox="294 326 449 239" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-2" xlink:href="#frame-2" class="panel-border"/>
+      </g>
+      <g id="panel-3" inkscape:groupmode="layer" inkscape:label="۳ · شکستن قفس">
+        <g clip-path="url(#crop-3)">
+          <svg x="11" y="305" width="1002" height="296" viewBox="14 629 491 243" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-3" xlink:href="#frame-3" class="panel-border"/>
+      </g>
+      <g id="panel-4" inkscape:groupmode="layer" inkscape:label="۴ · خطر">
+        <g clip-path="url(#crop-4)">
+          <svg x="540" y="590" width="473" height="319" viewBox="523 588 487 298" preserveAspectRatio="xMaxYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-4" xlink:href="#frame-4" class="panel-border"/>
+      </g>
+      <g id="panel-5" inkscape:groupmode="layer" inkscape:label="۵ · انتخاب خرد">
+        <g clip-path="url(#crop-5)">
+          <svg x="11" y="597" width="577" height="313" viewBox="14 907 468 266" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-5" xlink:href="#frame-5" class="panel-border"/>
+      </g>
+      <g id="panel-6" inkscape:groupmode="layer" inkscape:label="۶ · گرفتن سنگ">
+        <g clip-path="url(#crop-6)">
+          <svg x="498" y="896" width="515" height="304" viewBox="501 907 508 266" preserveAspectRatio="xMinYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-6" xlink:href="#frame-6" class="panel-border"/>
+      </g>
+      <g id="panel-7" inkscape:groupmode="layer" inkscape:label="۷ · ریزش سقف">
+        <g clip-path="url(#crop-7)">
+          <svg x="11" y="889" width="539" height="312" viewBox="523 15 486 291" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#continuity-art" xlink:href="#continuity-art"/>
+          </svg>
+        </g>
+        <use href="#frame-7" xlink:href="#frame-7" class="panel-border"/>
+      </g>
+      <g id="panel-8" inkscape:groupmode="layer" inkscape:label="۸ · سکوت">
+        <g clip-path="url(#crop-8)">
+          <svg x="11" y="1182" width="1002" height="341" viewBox="14 1192 995 325" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-8" xlink:href="#frame-8" class="panel-border"/>
+      </g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-7-shout" inkscape:label="صدای ریزش">
+        <path class="shout" d="M 70,91 L 107,83 L 86,33 L 163,53 L 187,14 L 239,45 L 290,11 L 329,43 L 390,17 L 414,50 L 488,24 L 493,68 L 561,51 L 542,97 L 602,124 L 561,152 L 595,194 L 534,199 L 550,245 L 478,229 L 446,269 L 394,243 L 340,266 L 299,244 L 211,306 L 222,251 L 154,264 L 149,226 L 79,241 L 95,196 L 37,178 L 73,140 L 31,111 Z" transform="translate(21 921) scale(.28)"/>
+        <text x="110.5" y="968" font-size="27">قرمپ!</text>
+      </g>
+    </g>
+  </g>
+</svg>

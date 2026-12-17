@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1800" height="2700" viewBox="0 0 1800 2700" xml:lang="fa"
+     aria-labelledby="page-title page-description">
+  <title id="page-title">صفحهٔ ۱۶ · پایان</title>
+  <desc id="page-description">نمونهٔ شش‌پنلی راست‌به‌چپ با گذر باریک ابرها و تصویر پایانی لبه‌به‌لبه.</desc>
+
+  <defs>
+    <clipPath id="clip-01"><use href="#frame-01" xlink:href="#frame-01"/></clipPath>
+    <clipPath id="clip-02"><use href="#frame-02" xlink:href="#frame-02"/></clipPath>
+    <clipPath id="clip-03"><use href="#frame-03" xlink:href="#frame-03"/></clipPath>
+    <clipPath id="clip-04"><use href="#frame-04" xlink:href="#frame-04"/></clipPath>
+    <clipPath id="clip-05"><use href="#frame-05" xlink:href="#frame-05"/></clipPath>
+    <clipPath id="clip-06"><use href="#frame-06" xlink:href="#frame-06"/></clipPath>
+  </defs>
+
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="کاغذ">
+    <rect width="1800" height="2700" fill="#fffdf5"/>
+  </g>
+
+  <g id="panel-01" inkscape:groupmode="layer" inkscape:label="پنل ۱ · مهربانی">
+    <g id="art-01" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-01)">
+      <path d="M 1110,96 h 594 v 480 h -594 Z" fill="#ead9c9"/>
+    </g>
+    <path id="frame-01" d="M 1110,96 h 594 v 480 h -594 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-02" inkscape:groupmode="layer" inkscape:label="پنل ۲ · یادبود">
+    <g id="art-02" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-02)">
+      <path d="M 96,96 h 978 v 480 h -978 Z" fill="#f2eadc"/>
+    </g>
+    <path id="frame-02" d="M 96,96 h 978 v 480 h -978 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-03" inkscape:groupmode="layer" inkscape:label="پنل ۳ · چند نسل بعد">
+    <g id="art-03" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-03)">
+      <path d="M 96,612 h 1608 v 397 h -1608 Z" fill="#f2eadc"/>
+    </g>
+    <path id="frame-03" d="M 96,612 h 1608 v 397 h -1608 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-04" inkscape:groupmode="layer" inkscape:label="پنل ۴ · گذر ابرها">
+    <g id="art-04" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-04)">
+      <path d="M 96,1045 h 1608 v 168 h -1608 Z" fill="#e7ecec"/>
+    </g>
+    <path id="frame-04" d="M 96,1045 h 1608 v 168 h -1608 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-05" inkscape:groupmode="layer" inkscape:label="پنل ۵ · مسابقه">
+    <g id="art-05" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-05)">
+      <path d="M 96,1249 h 1608 v 515 h -1608 Z" fill="#f7f0e2"/>
+    </g>
+    <path id="frame-05" d="M 96,1249 h 1608 v 515 h -1608 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-06" inkscape:groupmode="layer" inkscape:label="پنل ۶ · جام">
+    <g id="art-06" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-06)">
+      <path d="M 0,1800 h 1800 v 900 h -1800 Z" fill="#ead9c9"/>
+    </g>
+    <path id="frame-06" d="M 0,1800 h 1800 v 900 h -1800 Z" fill="none"/>
+  </g>
+
+  <g id="guides" inkscape:groupmode="layer" inkscape:label="راهنما و شماره‌ها"
+     font-family="Vazirmatn, Noto Sans Arabic, sans-serif" text-anchor="middle" direction="rtl">
+    <g id="guide-01" clip-path="url(#clip-01)">
+      <text x="1407" y="325" font-size="68" font-weight="700" fill="#17202b">۱</text>
+      <text x="1407" y="390" font-size="36" fill="#53636c">مهربانی</text>
+    </g>
+    <g id="guide-02" clip-path="url(#clip-02)">
+      <text x="585" y="325" font-size="68" font-weight="700" fill="#17202b">۲</text>
+      <text x="585" y="390" font-size="36" fill="#53636c">یادبود</text>
+    </g>
+    <g id="guide-03" clip-path="url(#clip-03)">
+      <text x="900" y="800" font-size="68" font-weight="700" fill="#17202b">۳</text>
+      <text x="900" y="865" font-size="36" fill="#53636c">چند نسل بعد</text>
+    </g>
+    <g id="guide-04" clip-path="url(#clip-04)">
+      <text x="900" y="1116" font-size="68" font-weight="700" fill="#17202b">۴</text>
+      <text x="900" y="1181" font-size="36" fill="#53636c">گذر ابرها</text>
+    </g>
+    <g id="guide-05" clip-path="url(#clip-05)">
+      <text x="900" y="1496" font-size="68" font-weight="700" fill="#17202b">۵</text>
+      <text x="900" y="1561" font-size="36" fill="#53636c">مسابقه</text>
+    </g>
+    <g id="guide-06" clip-path="url(#clip-06)">
+      <text x="900" y="2238" font-size="68" font-weight="700" fill="#17202b">۶</text>
+      <text x="900" y="2303" font-size="36" fill="#53636c">جام</text>
+    </g>
+    <text x="1704" y="58" text-anchor="start" font-size="35" font-weight="700" fill="#17202b">صفحهٔ ۱۶ · پایان</text>
+    <text x="96" y="58" text-anchor="end" font-size="29" fill="#53636c">خواندن از راست به چپ</text>
+  </g>
+
+  <g id="lettering" inkscape:groupmode="layer" inkscape:label="حروف‌گذاری"
+     font-family="Vazirmatn, Noto Sans Arabic, sans-serif" direction="rtl"/>
+</svg>

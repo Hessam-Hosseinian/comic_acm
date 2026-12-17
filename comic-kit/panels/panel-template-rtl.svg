@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1500" height="1220" viewBox="0 0 1500 1220" xml:lang="fa"
+     aria-labelledby="page-title page-description">
+  <title id="page-title">سه سنگ · قطعات چیدمان پنل</title>
+  <desc id="page-description">مجموعهٔ قاب‌های مستقل برای ساخت صفحهٔ فارسی و راست‌به‌چپ.</desc>
+
+  <defs>
+    <clipPath id="clip-wide"><use href="#frame-wide" xlink:href="#frame-wide"/></clipPath>
+    <clipPath id="clip-tall"><use href="#frame-tall" xlink:href="#frame-tall"/></clipPath>
+    <clipPath id="clip-slope-right"><use href="#frame-slope-right" xlink:href="#frame-slope-right"/></clipPath>
+    <clipPath id="clip-slope-left"><use href="#frame-slope-left" xlink:href="#frame-slope-left"/></clipPath>
+    <clipPath id="clip-base"><use href="#frame-base" xlink:href="#frame-base"/></clipPath>
+    <clipPath id="clip-inset"><use href="#frame-inset" xlink:href="#frame-inset"/></clipPath>
+  </defs>
+
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="کاغذ">
+    <rect width="1500" height="1220" fill="#fffdf5"/>
+  </g>
+
+  <g id="panel-wide" inkscape:groupmode="layer" inkscape:label="قاب پهن" transform="translate(88 198)">
+    <g id="art-wide" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-wide)"/>
+    <path id="frame-wide" d="M 0,0 h 756 v 266 h -756 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-tall" inkscape:groupmode="layer" inkscape:label="قاب عمودی" transform="translate(1070 172)">
+    <g id="art-tall" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-tall)"/>
+    <path id="frame-tall" d="M 0,0 h 252 v 320 h -252 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="diagonal-pair" inkscape:groupmode="layer" inkscape:label="جفت مورب" transform="translate(88 616)">
+
+    <g id="panel-slope-right" inkscape:groupmode="layer" inkscape:label="قاب مورب راست">
+      <g id="art-slope-right" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-slope-right)"/>
+      <path id="frame-slope-right" d="M 302,0 H 756 V 322 H 465 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </g>
+
+    <g id="panel-slope-left" inkscape:groupmode="layer" inkscape:label="قاب مورب چپ">
+      <g id="art-slope-left" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-slope-left)"/>
+      <path id="frame-slope-left" d="M 0,0 H 262 L 425,322 H 0 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </g>
+  </g>
+
+  <g id="inset-pair" inkscape:groupmode="layer" inkscape:label="قاب پایه و توکار" transform="translate(966 616)">
+
+    <g id="panel-base" inkscape:groupmode="layer" inkscape:label="قاب پایه">
+      <g id="art-base" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-base)"/>
+      <path id="frame-base" d="M 0,0 h 446 v 322 h -446 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </g>
+
+    <g id="panel-inset" inkscape:groupmode="layer" inkscape:label="قاب توکار">
+      <path d="M 32,164 h 182 v 128 h -182 Z" fill="#fffdf5" aria-hidden="true"/>
+      <g id="art-inset" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-inset)"/>
+      <path id="frame-inset" d="M 32,164 h 182 v 128 h -182 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </g>
+  </g>
+
+  <g id="balloon" inkscape:groupmode="layer" inkscape:label="بالن فارسی"
+     transform="translate(1004 1008) scale(.52)" font-family="Vazirmatn, Noto Sans Arabic, sans-serif" direction="rtl">
+    <path d="M 98,65 C 178,15 482,15 555,78 C 613,130 585,216 490,240 C 424,258 315,260 252,249 L 153,303 L 179,244 C 70,226 35,177 53,124 C 61,98 76,80 98,65 Z"
+          fill="#fffdf5" stroke="#17202b" stroke-width="8" stroke-linejoin="round"
+          vector-effect="non-scaling-stroke"/>
+    <text x="320" y="153" font-size="52" text-anchor="middle" fill="#17202b">متن فارسی بالن</text>
+  </g>
+
+  <g id="guides" inkscape:groupmode="layer" inkscape:label="راهنمای شیت"
+     font-family="Vazirmatn, Noto Sans Arabic, sans-serif" direction="rtl" text-anchor="start">
+    <text x="1412" y="72" font-size="48" font-weight="700" fill="#17202b">سه سنگ · قطعات چیدمان پنل</text>
+    <text x="844" y="156" font-size="32" fill="#53636c">قاب پهن</text>
+    <text x="1322" y="140" font-size="32" fill="#53636c">قاب عمودی</text>
+    <text x="844" y="576" font-size="32" fill="#53636c">جفت مورب</text>
+    <text x="1412" y="576" font-size="32" fill="#53636c">قاب توکار</text>
+    <text x="844" y="1098" font-size="30" fill="#53636c">گروه قاب را همراه با زیرلایهٔ تصویر کپی کنید.</text>
+  </g>
+</svg>

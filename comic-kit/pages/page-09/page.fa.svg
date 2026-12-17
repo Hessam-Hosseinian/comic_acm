@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · چیزهایی که ندیده بود</title>
+  <desc>صفحه‌ی 9 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 9. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 5 frames and 4 tiers, with these numbers of frames from top to bottom: 1, 2, 1, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Cold ruins echo the dust-and-smoke visions of page 3. Cobalt light and sparse red. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Life alone amid celestial ruins stops before joining stones and studies blue piece. Leave open sky above her.
+2. A LEGO soldier in dark blue, rust-red scarf and cream shield stripe stands over enemy; tight crop hides both claws; no injury detail.
+3. Wider view of same position shows sword on ground and soldier wrapping a clean bandage around enemy's LEGO arm.
+4. Same isolated child amid ruined home; a stranger now offers a claw from frame edge, child reaches back.
+5. Still close-up of Life, blue reflected in her eyes, sad doubt.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="revision-prompt">
+Use case: precise-object-edit. Image 1 is the exact current 1024×1536 unlettered comic source raster, five panels; preserve full portrait registration and layout. Image 2 is the reference gemstone sheet, its lower row the exact three distinct forms. Image 3 is the established artwork for the war child from page 3 (the little orange-brown-haired CHILD in beige torn unadorned clothes hugging a small tan teddy, rightmost panel of the third tier in image 3). 
+Only edit these areas. In the top large frame, remove the DUPLICATE blue stone completely from the plinth near (579,350); replace it with continuation of flat rubble surface. Leave only the two separate red and golden pieces on the same slab, with an obvious space between them: broad rounded RIGHT outline, notched LEFT and short base for the red; tall three-pronged branch with lower stem for the gold. Life holds the ONE blue stone at x426 y198; copy exact stepped asymmetric L-like blue reference with broad rounded left side, high left lobe and lower stair-step right notch, no generic diamond. Keep the red-haired woman's pensive face and red clothes. 
+In the WIDE THIRD RAW TIER of image 1 around y873–1175, rework just the child at center-left. The current orange-haired gold-robed minifigure with a golden necklace wrongly resembles the god Creation. It should be the SAME small war CHILD from image 3, with childlike proportions, tousled copper-brown hair (shorter and less curled than Creation), plain torn beige tunic, sleeves, visible sad eyes, and the same small TAN teddy hugged in one C-claw. The child's other C-claw reaches toward the stranger's open C-hand entering from the right. Remove the entire yellow/gold pendant and all deity-shaped jewelry and clothes; the child has no stone. Same ruined house and torn fabric, no deity. Preserve the staged closeup of a soldier then reveal him bandaging the wounded opponent; the two raw second-tier squares do not change. Preserve bottom close-up with blue reflected in Life's eyes and restrained sadness. No lettering, no balloons, no panel frame edits. Same 1024×1536 full image and style.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .speech { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .god-name { font-weight:800; }
+    #lettering .life-name { fill:#a4263d; }
+    #lettering .wisdom-name { fill:#1b5498; }
+    .panel-border { fill:none; stroke:#17202b; stroke-width:4; stroke-linejoin:round; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <image id="revision-art" width="1024" height="1536" href="art-story-v02.png" xlink:href="art-story-v02.png"/>
+        <filter id="soft-revision-edges" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="revision-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-revision-edges)">
+            <rect x="376" y="153" width="104" height="121" rx="10"/>
+            <rect x="507" y="245" width="290" height="157" rx="10"/>
+            <rect x="244" y="878" width="435" height="299" rx="12"/>
+          </g>
+        </mask>
+
+        <g id="native-art">
+          <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+          <use href="#revision-art" xlink:href="#revision-art" mask="url(#revision-mask)"/>
+
+        </g>
+        <path id="frame-1" d="M 11,12 H 1013 V 422 L 11,469 Z"/>
+        <clipPath id="crop-1"><use href="#frame-1" xlink:href="#frame-1"/></clipPath>
+        <path id="frame-2" d="M 600,456 L 1013,438 V 827 L 525,869 Z"/>
+        <clipPath id="crop-2"><use href="#frame-2" xlink:href="#frame-2"/></clipPath>
+        <path id="frame-3" d="M 11,485 L 586,456 L 509,871 L 11,843 Z"/>
+        <clipPath id="crop-3"><use href="#frame-3" xlink:href="#frame-3"/></clipPath>
+        <path id="frame-4" d="M 11,859 L 509,887 L 1013,842 V 1156 L 11,1192 Z"/>
+        <clipPath id="crop-4"><use href="#frame-4" xlink:href="#frame-4"/></clipPath>
+        <path id="frame-5" d="M 11,1207 L 1013,1172 V 1523 H 11 Z"/>
+        <clipPath id="crop-5"><use href="#frame-5" xlink:href="#frame-5"/></clipPath>
+      </defs>
+      <g id="panel-1" inkscape:groupmode="layer" inkscape:label="۱ · تردید">
+        <g clip-path="url(#crop-1)">
+          <svg x="11" y="12" width="1002" height="457" viewBox="14 15 995 431" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-1" xlink:href="#frame-1" class="panel-border"/>
+      </g>
+      <g id="panel-2" inkscape:groupmode="layer" inkscape:label="۲ · نگاه اول">
+        <g clip-path="url(#crop-2)">
+          <svg x="525" y="438" width="488" height="431" viewBox="14 461 421 398" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-2" xlink:href="#frame-2" class="panel-border"/>
+      </g>
+      <g id="panel-3" inkscape:groupmode="layer" inkscape:label="۳ · بیرون قاب">
+        <g clip-path="url(#crop-3)">
+          <svg x="11" y="456" width="575" height="415" viewBox="453 461 556 398" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-3" xlink:href="#frame-3" class="panel-border"/>
+      </g>
+      <g id="panel-4" inkscape:groupmode="layer" inkscape:label="۴ · دست کمک">
+        <g clip-path="url(#crop-4)">
+          <svg x="11" y="842" width="1002" height="350" viewBox="14 875 995 297" preserveAspectRatio="xMidYMax slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-4" xlink:href="#frame-4" class="panel-border"/>
+      </g>
+      <g id="panel-5" inkscape:groupmode="layer" inkscape:label="۵ · نگاه زندگی">
+        <g clip-path="url(#crop-5)">
+          <svg x="11" y="1172" width="1002" height="351" viewBox="14 1187 995 331" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-5" xlink:href="#frame-5" class="panel-border"/>
+      </g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <path class="speech" d="M 687,90 Q 694,100 686,111 L 701,112 Q 708,100 704,90 Z"/>
+      <g id="panel-1-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 631,31 H 954 Q 975,31 975,52 V 75 Q 975,96 954,96 H 631 Q 610,96 610,75 V 52 Q 610,31 631,31 Z"/>
+        <text class="god-name life-name" x="792.5" y="50" font-size="15">زندگی</text>
+        <text x="792.5" y="80.5" font-size="22">از همون اول تماشاشون کردم.</text>
+      </g>
+      <g id="panel-1-line-2" inkscape:label="زندگی">
+        <path class="speech" d="M 465,104 H 734 Q 755,104 755,125 V 133 Q 755,154 734,154 H 488 L 411,167 L 468,154 H 465 Q 444,154 444,133 V 125 Q 444,104 465,104 Z"/>
+        <text x="599.5" y="136.0" font-size="22">می‌شناسمشون… مگه نه؟</text>
+      </g>
+      <g id="panel-2-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 818,466 H 971 Q 992,466 992,487 V 500 Q 992,521 971,521 H 969 L 1005,526 L 949,521 H 818 Q 797,521 797,500 V 487 Q 797,466 818,466 Z"/>
+        <text x="894.5" y="500.5" font-size="22">ببین. باز هم.</text>
+      </g>
+    </g>
+  </g>
+</svg>

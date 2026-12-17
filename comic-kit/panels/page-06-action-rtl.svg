@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1800" height="2700" viewBox="0 0 1800 2700" xml:lang="fa"
+     aria-labelledby="page-title page-description">
+  <title id="page-title">صفحهٔ ۶ · رویارویی</title>
+  <desc id="page-description">نمونهٔ هشت‌پنلی راست‌به‌چپ با قاب‌های مورب در میانهٔ صفحه.</desc>
+
+  <defs>
+    <clipPath id="clip-01"><use href="#frame-01" xlink:href="#frame-01"/></clipPath>
+    <clipPath id="clip-02"><use href="#frame-02" xlink:href="#frame-02"/></clipPath>
+    <clipPath id="clip-03"><use href="#frame-03" xlink:href="#frame-03"/></clipPath>
+    <clipPath id="clip-04"><use href="#frame-04" xlink:href="#frame-04"/></clipPath>
+    <clipPath id="clip-05"><use href="#frame-05" xlink:href="#frame-05"/></clipPath>
+    <clipPath id="clip-06"><use href="#frame-06" xlink:href="#frame-06"/></clipPath>
+    <clipPath id="clip-07"><use href="#frame-07" xlink:href="#frame-07"/></clipPath>
+    <clipPath id="clip-08"><use href="#frame-08" xlink:href="#frame-08"/></clipPath>
+  </defs>
+
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="کاغذ">
+    <rect width="1800" height="2700" fill="#fffdf5"/>
+  </g>
+
+  <g id="panel-01" inkscape:groupmode="layer" inkscape:label="پنل ۱ · آغاز رویارویی">
+    <g id="art-01" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-01)">
+      <path d="M 96,96 h 1608 v 380 h -1608 Z" fill="#f2eadc"/>
+    </g>
+    <path id="frame-01" d="M 96,96 h 1608 v 380 h -1608 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-02" inkscape:groupmode="layer" inkscape:label="پنل ۲ · جا خالی">
+    <g id="art-02" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-02)">
+      <path d="M 998,512 h 706 v 341 h -706 Z" fill="#f7f0e2"/>
+    </g>
+    <path id="frame-02" d="M 998,512 h 706 v 341 h -706 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-03" inkscape:groupmode="layer" inkscape:label="پنل ۳ · بالا آمدن ستون‌ها">
+    <g id="art-03" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-03)">
+      <path d="M 96,512 h 866 v 341 h -866 Z" fill="#ead9c9"/>
+    </g>
+    <path id="frame-03" d="M 96,512 h 866 v 341 h -866 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-04" inkscape:groupmode="layer" inkscape:label="پنل ۴ · جهش">
+    <g id="art-04" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-04)">
+      <path d="M 696,889 H 1704 V 1452 H 1026 Z" fill="#e7ecec"/>
+    </g>
+    <path id="frame-04" d="M 696,889 H 1704 V 1452 H 1026 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-05" inkscape:groupmode="layer" inkscape:label="پنل ۵ · سنگ از دست می‌رود">
+    <g id="art-05" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-05)">
+      <path d="M 96,889 H 654 L 984,1452 H 96 Z" fill="#ead9c9"/>
+    </g>
+    <path id="frame-05" d="M 96,889 H 654 L 984,1452 H 96 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-06" inkscape:groupmode="layer" inkscape:label="پنل ۶ · گرفتن سنگ">
+    <g id="art-06" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-06)">
+      <path d="M 886,1488 h 818 v 342 h -818 Z" fill="#f2eadc"/>
+    </g>
+    <path id="frame-06" d="M 886,1488 h 818 v 342 h -818 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-07" inkscape:groupmode="layer" inkscape:label="پنل ۷ · بسته‌شدن قفس">
+    <g id="art-07" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-07)">
+      <path d="M 96,1488 h 754 v 342 h -754 Z" fill="#e7ecec"/>
+    </g>
+    <path id="frame-07" d="M 96,1488 h 754 v 342 h -754 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="panel-08" inkscape:groupmode="layer" inkscape:label="پنل ۸ · پیروزی ظاهری">
+    <g id="art-08" inkscape:groupmode="layer" inkscape:label="تصویر" clip-path="url(#clip-08)">
+      <path d="M 96,1866 h 1608 v 738 h -1608 Z" fill="#ead9c9"/>
+    </g>
+    <path id="frame-08" d="M 96,1866 h 1608 v 738 h -1608 Z" fill="none" stroke="#17202b" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="guides" inkscape:groupmode="layer" inkscape:label="راهنما و شماره‌ها"
+     font-family="Vazirmatn, Noto Sans Arabic, sans-serif" text-anchor="middle" direction="rtl">
+    <g id="guide-01" clip-path="url(#clip-01)">
+      <text x="900" y="272" font-size="68" font-weight="700" fill="#17202b">۱</text>
+      <text x="900" y="337" font-size="36" fill="#53636c">آغاز رویارویی</text>
+    </g>
+    <g id="guide-02" clip-path="url(#clip-02)">
+      <text x="1351" y="672" font-size="68" font-weight="700" fill="#17202b">۲</text>
+      <text x="1351" y="737" font-size="36" fill="#53636c">جا خالی</text>
+    </g>
+    <g id="guide-03" clip-path="url(#clip-03)">
+      <text x="529" y="672" font-size="68" font-weight="700" fill="#17202b">۳</text>
+      <text x="529" y="737" font-size="36" fill="#53636c">بالا آمدن ستون‌ها</text>
+    </g>
+    <g id="guide-04" clip-path="url(#clip-04)">
+      <text x="1303" y="1158" font-size="68" font-weight="700" fill="#17202b">۴</text>
+      <text x="1303" y="1223" font-size="36" fill="#53636c">جهش</text>
+    </g>
+    <g id="guide-05" clip-path="url(#clip-05)">
+      <text x="420" y="1158" font-size="68" font-weight="700" fill="#17202b">۵</text>
+      <text x="420" y="1223" font-size="36" fill="#53636c">سنگ از دست می‌رود</text>
+    </g>
+    <g id="guide-06" clip-path="url(#clip-06)">
+      <text x="1295" y="1648" font-size="68" font-weight="700" fill="#17202b">۶</text>
+      <text x="1295" y="1713" font-size="36" fill="#53636c">گرفتن سنگ</text>
+    </g>
+    <g id="guide-07" clip-path="url(#clip-07)">
+      <text x="473" y="1648" font-size="68" font-weight="700" fill="#17202b">۷</text>
+      <text x="473" y="1713" font-size="36" fill="#53636c">بسته‌شدن قفس</text>
+    </g>
+    <g id="guide-08" clip-path="url(#clip-08)">
+      <text x="900" y="2221" font-size="68" font-weight="700" fill="#17202b">۸</text>
+      <text x="900" y="2286" font-size="36" fill="#53636c">پیروزی ظاهری</text>
+    </g>
+    <text x="1704" y="58" text-anchor="start" font-size="35" font-weight="700" fill="#17202b">صفحهٔ ۶ · رویارویی</text>
+    <text x="96" y="58" text-anchor="end" font-size="29" fill="#53636c">خواندن از راست به چپ</text>
+  </g>
+
+  <g id="lettering" inkscape:groupmode="layer" inkscape:label="حروف‌گذاری"
+     font-family="Vazirmatn, Noto Sans Arabic, sans-serif" direction="rtl"/>
+</svg>

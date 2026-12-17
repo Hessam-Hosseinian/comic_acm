@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · آخرین استفاده</title>
+  <desc>صفحه‌ی 15 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 15. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 6 frames and 5 tiers, with these numbers of frames from top to bottom: 1, 1, 1, 1, 2. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Golden field, original red/yellow/blue powers distinct, end in dusk. Full width speech-heavy upper tiers with figures low and uncluttered heading space. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Farmer 1, 2 and 3 debate beside three stones in grass, hand hesitates, position speakers right to left in that order. Clear upper band for three balloons.
+2. Farmer 1 turns to Life. Life looks from red stone toward village, requesting an ordinary life. Clear upper band for four balloons.
+3. Three farmers agree, position Farmer 3 right holding blue, Farmer 1 center red, Farmer 2 left yellow. Life apart. Space above each for its own balloon.
+4. Silent broad union: assembled emblem, three separate colored beams towards the three farmers, fading light around Life; no white union, field undisturbed.
+5. Life sees tiny ordinary scratch by canal, Farmer 2 offers cloth, three stones off in grass colored but matte.
+6. At dusk farmers walk toward village with tools, Life picks up spare shovel and follows, small figures and large sky.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .effect { paint-order:stroke; stroke:#fffdf5; stroke-width:5; stroke-linejoin:round; font-weight:800; }
+    #lettering .verdict { fill:#145638; font-weight:750; }
+    #lettering .speech, #lettering .caption { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .caption { fill:#fff4db; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs><image id="native-art" width="1024" height="1536" href="art.png" xlink:href="art.png"/><clipPath id="window-1"><rect x="518" y="1239" width="496" height="283"/></clipPath><clipPath id="window-2"><rect x="20" y="1239" width="488" height="283"/></clipPath></defs><use href="#native-art" xlink:href="#native-art"/><rect x="10" y="1238" width="1004" height="285" fill="#fffdf5"/><g clip-path="url(#window-1)"><use href="#native-art" xlink:href="#native-art" transform="translate(503.0000 0.0000) scale(1.000000)"/></g><g clip-path="url(#window-2)"><use href="#native-art" xlink:href="#native-art" transform="translate(-501.0000 0.0000) scale(1.000000)"/></g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-1-line-1">
+        <path class="speech" d="M 793.4,67.5 A 100.5,22.0 0 1 1 845.8,70.0 Q 828.5,78.4 793.8,95.1 Q 793.5,76.7 793.4,67.5 Z"/>
+        <text x="840.0" y="55.4" font-size="23">پس بشکنیمشون.</text>
+      </g>
+      <g id="panel-1-line-2">
+        <path class="speech" d="M 497.4,98.1 A 131.0,36.1 0 1 1 564.8,93.1 Q 562.6,103.1 558.3,123.1 Q 517.7,106.5 497.4,98.1 Z"/>
+        <text x="498.0" y="55.4" font-size="23">اگه هر چی ساخته‌ان هم</text>
+        <text x="498.0" y="83.5" font-size="23">از بین بره چی؟</text>
+      </g>
+      <g id="panel-1-line-3">
+        <path class="speech" d="M 114.1,136.3 A 130.0,50.1 0 1 1 180.4,144.2 Q 161.7,152.5 124.2,169.2 Q 117.5,147.3 114.1,136.3 Z"/>
+        <text x="184.0" y="73.4" font-size="23">لازم نیست بشکنیمشون.</text>
+        <text x="184.0" y="101.5" font-size="23">فقط نیرو رو ازشون</text>
+        <text x="184.0" y="129.5" font-size="23">بگیریم.</text>
+      </g>
+      <g id="panel-2-line-1">
+        <path class="speech" d="M 733.5,425.5 A 52.0,22.0 0 1 1 760.6,428.0 Q 751.8,435.8 734.1,451.4 Q 733.7,434.1 733.5,425.5 Z"/>
+        <text x="758.0" y="413.4" font-size="23">او چی؟</text>
+      </g>
+      <g id="panel-2-line-2">
+        <path class="speech" d="M 272.4,475.2 A 186.5,50.1 0 1 1 367.3,467.1 Q 362.1,477.6 351.8,498.5 Q 298.8,482.9 272.4,475.2 Z"/>
+        <text x="266.0" y="404.4" font-size="23">فانی‌ام کنین. این‌همه وقت زندگی‌تون</text>
+        <text x="266.0" y="432.4" font-size="23">رو تماشا کردم. دلم می‌خواد خودم</text>
+        <text x="266.0" y="460.5" font-size="23">امتحانش کنم.</text>
+      </g>
+      <g id="panel-2-line-3">
+        <path class="speech" d="M 679.4,524.6 A 167.0,22.0 0 1 1 766.4,527.2 Q 738.0,535.0 681.2,550.6 Q 680.0,533.3 679.4,524.6 Z"/>
+        <text x="758.0" y="512.6" font-size="23">این کار گذشته رو درست نمی‌کنه.</text>
+      </g>
+      <g id="panel-2-line-4">
+        <path class="speech" d="M 263.0,527.2 A 59.5,22.0 0 1 1 294.0,524.6 Q 293.8,533.3 293.4,550.6 Q 273.1,535.0 263.0,527.2 Z"/>
+        <text x="266.0" y="512.6" font-size="23">می‌دونم.</text>
+      </g>
+      <g id="panel-3-line-1">
+        <path class="speech" d="M 773.0,727.8 A 128.0,36.1 0 1 1 838.6,733.1 Q 819.4,740.3 781.1,754.5 Q 775.7,736.7 773.0,727.8 Z"/>
+        <text x="840.0" y="690.4" font-size="23">دنیا و هر کی توشه سالم</text>
+        <text x="840.0" y="718.4" font-size="23">بمونه.</text>
+      </g>
+      <g id="panel-3-line-2">
+        <path class="speech" d="M 513.4,733.1 A 128.5,36.1 0 1 1 579.3,727.8 Q 576.6,736.7 571.1,754.5 Q 532.6,740.3 513.4,733.1 Z"/>
+        <text x="512.0" y="690.4" font-size="23">بذارین اون هم مثل یکی</text>
+        <text x="512.0" y="718.4" font-size="23">از ما زندگی کنه.</text>
+      </g>
+      <g id="panel-3-line-3">
+        <path class="speech" d="M 132.6,752.9 A 119.0,50.1 0 1 1 193.0,761.1 Q 176.4,768.3 143.3,782.6 Q 136.2,762.8 132.6,752.9 Z"/>
+        <text x="198.0" y="690.4" font-size="23">و این سنگ‌ها دیگه</text>
+        <text x="198.0" y="718.5" font-size="23">هیچ‌وقت به هیچ‌کس</text>
+        <text x="198.0" y="746.5" font-size="23">نیرو ندن.</text>
+      </g>
+      <g id="panel-5-line-1">
+        <path class="speech" d="M 860.4,1300.5 A 58.0,22.0 0 1 1 890.6,1303.0 Q 880.7,1311.0 860.8,1327.0 Q 860.5,1309.3 860.4,1300.5 Z"/>
+        <text x="887.5" y="1288.4" font-size="23">درد داره.</text>
+      </g>
+      <g id="panel-5-line-2">
+        <path class="speech" d="M 640.0,1294.0 A 85.5,22.0 0 1 1 684.5,1291.5 Q 684.3,1300.3 683.8,1318.0 Q 654.6,1302.0 640.0,1294.0 Z"/>
+        <text x="644.5" y="1279.4" font-size="23">آره. پیش میاد.</text>
+      </g>
+      <g id="panel-6-line-1">
+        <path class="speech" d="M 307.2,1309.5 A 59.0,22.0 0 1 1 337.9,1312.0 Q 327.8,1320.0 307.7,1336.0 Q 307.3,1318.3 307.2,1309.5 Z"/>
+        <text x="334.8" y="1297.4" font-size="23">متاسفم.</text>
+      </g>
+    </g>
+  </g>
+</svg>

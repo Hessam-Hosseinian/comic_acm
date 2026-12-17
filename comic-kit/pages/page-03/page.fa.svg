@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · آنچه شدند</title>
+  <desc>صفحه‌ی 3 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 3. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 6 frames and 4 tiers, with these numbers of frames from top to bottom: 1, 1, 3, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Begin golden and expansive, turn to smoke, burnt orange and cold slate. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1.  flourishing LEGO civilization, ships, golden farms, bridges, builders and market.
+2. First appearance of the three farmers, golden wheat, damaged irrigation junction and hand-drawn map; Farmer 1 talks from right and Farmer 2 left, Farmer 3 studies. No gods here.
+3. Ruler studies territory map, soldiers behind throne.
+4. Non-graphic distant battle and building smoke, retain a memorable dark blue soldier uniform with cream shield stripe and rust-red scarf for page 9.
+5. Small crying LEGO child in the ruined home.
+6. Big panoramic overview of burning toy cities, crimson-haired Life watches from far above, stricken and angry.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="hand-edit-prompt">
+Use case: precise-object-edit. Image 1 is the exact original unlettered comic raster, 1024 × 1536 portrait. Image 2 is the project minifigure lineup, reference for authentic toy geometry. Locally correct the visible foreground hands only in the second wide horizontal tier (three farmers at the irrigation map, original page pixels approximately y=383–730), and the yellow hands of the child holding a toy in the far right small panel of the third tier. Keep all faces, hair, character identities, color, clothing, forearms, posing, scene composition, exact panel boundaries and registration, all surrounding pixels, and the rest of the page. A LEGO minifigure hand must be ONE visibly continuous rigid yellow plastic gripping claw molded into a C shape with a true open dark slot and two smooth blunt tips. There are no finger separations, thumb, nails, realistic palm, indentation seams across the claw or stacked pieces. Keep the cylindrical wrist attachment and the single smooth shape. Main corrections: in the farm panel, make the curly-haired farmer's near-cheek hand and the dark-haired blue-scarf farmer's chin hand visibly open molded LEGO C-claws, preserving their thoughtful gestures and keeping their mouths intact; keep their other hands similarly molded. Preserve the open raised hand and resting palm of the orange-haired farmer as one-piece C-claws with a real open slot. In the child panel make the two toy-gripping yellow hands integrated blunt toy C-claws curled around the object. Preserve the child's expression, sleeve and teddy bear. If an existing hand already has the correct molded shape, retain it. Match same black ink contours, yellow toy plastic, flat cel-shaded graphic-novel halftone. No text. Return full page at same positions so only small local touch-ups can be composited.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .effect { paint-order:stroke; stroke:#fffdf5; stroke-width:5; stroke-linejoin:round; font-weight:800; }
+    #lettering .verdict { fill:#145638; font-weight:750; }
+    #lettering .speech, #lettering .caption { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .caption { fill:#fff4db; }
+    #lettering .god-name { font-weight:800; }
+    #lettering .life-name { fill:#a4263d; }
+    .panel-border { fill:none; stroke:#17202b; stroke-width:4; stroke-linejoin:round; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <filter id="soft-hand-edit-edges" x="-8%" y="-6%" width="116%" height="112%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="hand-edit-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-hand-edit-edges)">
+            <rect x="143" y="301" width="41" height="35" rx="8"/>
+            <rect x="168" y="548" width="62" height="64" rx="12"/>
+            <rect x="106" y="622" width="77" height="65" rx="12"/>
+            <rect x="337" y="503" width="55" height="48" rx="10"/>
+            <rect x="254" y="584" width="69" height="40" rx="9"/>
+            <rect x="430" y="506" width="65" height="70" rx="12"/>
+            <rect x="546" y="620" width="85" height="64" rx="12"/>
+            <rect x="156" y="915" width="65" height="64" rx="10"/>
+            <rect x="77" y="1007" width="74" height="65" rx="10"/>
+            <rect x="846" y="988" width="106" height="60" rx="11"/>
+          </g>
+        </mask>
+        <g id="native-art">
+          <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+          <image width="1024" height="1536" href="art-hands-v02.png" xlink:href="art-hands-v02.png" mask="url(#hand-edit-mask)"/>
+        </g>
+        <path id="frame-1" d="M 11,12 H 1013 V 346 L 11,370 Z"/>
+        <path id="frame-2" d="M 11,383 L 1013,359 V 741 L 11,728 Z"/>
+        <path id="frame-3" d="M 680,751 L 1013,754 V 1112 L 605,1129 Z"/>
+        <path id="frame-4" d="M 281,746 L 665,751 L 590,1130 L 353,1139 Z"/>
+        <path id="frame-5" d="M 11,741 L 267,745 L 339,1140 L 11,1152 Z"/>
+        <path id="frame-6" d="M 11,1165 L 1013,1125 V 1523 H 11 Z"/>
+        <clipPath id="crop-1"><use href="#frame-1" xlink:href="#frame-1"/></clipPath>
+        <clipPath id="crop-2"><use href="#frame-2" xlink:href="#frame-2"/></clipPath>
+        <clipPath id="crop-3"><use href="#frame-3" xlink:href="#frame-3"/></clipPath>
+        <clipPath id="crop-4"><use href="#frame-4" xlink:href="#frame-4"/></clipPath>
+        <clipPath id="crop-5"><use href="#frame-5" xlink:href="#frame-5"/></clipPath>
+        <clipPath id="crop-6"><use href="#frame-6" xlink:href="#frame-6"/></clipPath>
+      </defs>
+      <g id="panel-1" inkscape:groupmode="layer" inkscape:label="۱ · گذر زمان">
+        <g clip-path="url(#crop-1)"><svg x="11" y="12" width="1002" height="358" viewBox="14 16 995 352" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-1" xlink:href="#frame-1" class="panel-border"/>
+      </g>
+      <g id="panel-2" inkscape:groupmode="layer" inkscape:label="۲ · سه کشاورز">
+        <g clip-path="url(#crop-2)"><svg x="11" y="359" width="1002" height="382" viewBox="14 385 995 343" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-2" xlink:href="#frame-2" class="panel-border"/>
+      </g>
+      <g id="panel-3" inkscape:groupmode="layer" inkscape:label="۳ · مرزها">
+        <g clip-path="url(#crop-3)"><svg x="605" y="751" width="408" height="378" viewBox="14 746 353 381" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-3" xlink:href="#frame-3" class="panel-border"/>
+      </g>
+      <g id="panel-4" inkscape:groupmode="layer" inkscape:label="۴ · جنگ">
+        <g clip-path="url(#crop-4)"><svg x="281" y="746" width="384" height="393" viewBox="385 746 312 381" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-4" xlink:href="#frame-4" class="panel-border"/>
+      </g>
+      <g id="panel-5" inkscape:groupmode="layer" inkscape:label="۵ · کودک">
+        <g clip-path="url(#crop-5)"><svg x="11" y="741" width="328" height="411" viewBox="715 746 295 381" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-5" xlink:href="#frame-5" class="panel-border"/>
+      </g>
+      <g id="panel-6" inkscape:groupmode="layer" inkscape:label="۶ · زندگی تماشا می‌کند">
+        <g clip-path="url(#crop-6)"><svg x="11" y="1125" width="1002" height="398" viewBox="14 1145 995 374" preserveAspectRatio="xMidYMid slice" overflow="hidden"><use href="#native-art" xlink:href="#native-art"/></svg></g>
+        <use href="#frame-6" xlink:href="#frame-6" class="panel-border"/>
+      </g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-1-line-1">
+        <rect class="caption" x="687.0" y="26.0" width="170.0" height="41.1" rx="2"/>
+        <text x="772.0" y="53.9" font-size="23">دوران‌ها گذشت.</text>
+      </g>
+      <g id="panel-1-line-2">
+        <rect class="caption" x="159.0" y="26.0" width="214.0" height="41.1" rx="2"/>
+        <text x="266.0" y="53.9" font-size="23">و بعد، قرن‌های دیگه.</text>
+      </g>
+      <g id="panel-2-line-1">
+        <path class="speech" d="M 654,373 H 951 Q 979,373 979,398 V 452 Q 979,479 951,479 H 704 L 641,502 L 660,479 H 654 Q 626,479 626,452 V 398 Q 626,373 654,373 Z"/>
+        <text x="802.5" y="405" font-size="22">اگه مسیر آبِ کانال غربی رو</text>
+        <text x="802.5" y="432" font-size="22">عوض کنیم، مزرعه‌های پایین رو</text>
+        <text x="802.5" y="459" font-size="22">نجات می‌دیم.</text>
+      </g>
+      <g id="panel-2-line-2">
+        <path class="speech" d="M 71,393 H 272 Q 296,393 296,417 V 447 Q 296,471 272,471 H 209 L 177,508 L 179,471 H 71 Q 47,471 47,447 V 417 Q 47,393 71,393 Z"/>
+        <text x="171.5" y="424" font-size="22">و می‌ذاریم مزرعه‌های</text>
+        <text x="171.5" y="451" font-size="22">شرقی خشک بمونن؟</text>
+      </g>
+      <g id="panel-3-line-1">
+        <rect class="caption" x="720" y="771" width="273" height="41.1" rx="2"/>
+        <text x="856.5" y="798.9" font-size="23">شهر ساختن. پادشاهی. مرز.</text>
+      </g>
+      <g id="panel-4-line-1">
+        <rect class="caption" x="363" y="777" width="221" height="41.1" rx="2"/>
+        <text x="473.5" y="804.9" font-size="23">و با مرزها، جنگ اومد.</text>
+      </g>
+      <g id="panel-5-line-1">
+        <rect class="caption" x="27" y="766" width="222" height="69.1" rx="2"/>
+        <text x="138" y="793.9" font-size="23">بی‌گناه‌ها هم کنار</text>
+        <text x="138" y="821.9" font-size="23">گناهکارها رنج کشیدن.</text>
+      </g>
+      <g id="panel-6-line-1">
+        <rect class="caption" x="672" y="1149" width="326" height="41.1" rx="2"/>
+        <text x="835" y="1176.9" font-size="23"><tspan class="god-name life-name">زندگی</tspan> همه‌شون رو تماشا می‌کرد.</text>
+      </g>
+      <g id="panel-6-line-2">
+        <rect class="caption" x="306.5" y="1170" width="353" height="69.1" rx="2"/>
+        <text x="483" y="1197.9" font-size="23">هر جونی رو که به دنیا می‌آوردن حس</text>
+        <text x="483" y="1225.9" font-size="23">می‌کرد… و هر جونی رو که می‌گرفتن.</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · میراث</title>
+  <desc>صفحه‌ی 11 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 11. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 5 frames and 4 tiers, with these numbers of frames from top to bottom: 1, 1, 2, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Echo page 2 in shapes, keep distinct red, yellow, blue throughout and maintain sober atmospheric ruins. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Life under hovering interlocked emblem, red yellow blue rise, she expects white to return.
+2. Largest: red, yellow and blue streams remain separate, curve around Life and sweep down to fields below; no stream touches her, empty space above Life where white should be.
+3. Villagers and the three farmers look up at a simple colorful memory of their three makers and the first people.
+4. Wide-time symbolic flashback of Wisdom's claw at the original first union; three DISTINCT colored strands reaching three different mortal claws, one emblem.
+5. Life extends claw toward emblem, no light returns; she lowers it in grief, wide empty space for two bubbles.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .effect { paint-order:stroke; stroke:#fffdf5; stroke-width:5; stroke-linejoin:round; font-weight:800; }
+    #lettering .verdict { fill:#145638; font-weight:750; }
+    #lettering .speech, #lettering .caption { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .caption { fill:#fff4db; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <g id="panel-2-line-1">
+        <path class="speech" d="M 610.7,390.5 A 49.0,22.0 0 1 1 636.2,393.0 Q 627.8,401.4 610.9,418.1 Q 610.7,399.7 610.7,390.5 Z"/>
+        <text x="633.4" y="378.4" font-size="23">…چی؟</text>
+      </g>
+      <g id="panel-4-line-1">
+        <rect class="caption" x="54.5" y="718.0" width="365.0" height="97.2" rx="2"/>
+        <text x="237.0" y="745.9" font-size="23">پیوند اول مال خدایان بود. پیوند بعدی</text>
+        <text x="237.0" y="774.0" font-size="23">مال اونایی می‌شد که خدایان ساخته</text>
+        <text x="237.0" y="802.0" font-size="23">بودن.</text>
+      </g>
+      <g id="panel-5-line-1">
+        <path class="speech" d="M 707.5,1204.5 A 109.0,22.0 0 1 1 764.3,1207.0 Q 745.5,1215.4 707.9,1232.1 Q 707.6,1213.7 707.5,1204.5 Z"/>
+        <text x="758.0" y="1192.4" font-size="23">نیرو رو به اونا دادی.</text>
+      </g>
+      <g id="panel-5-line-2">
+        <path class="speech" d="M 259.5,1216.0 A 112.0,22.0 0 1 1 317.9,1213.5 Q 317.8,1222.7 317.5,1241.1 Q 278.9,1224.4 259.5,1216.0 Z"/>
+        <text x="266.0" y="1201.4" font-size="23">بهشون اعتماد کردی.</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · هنوز ارزش زیستن</title>
+  <desc>صفحه‌ی 10 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 10. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 6 frames and 4 tiers, with these numbers of frames from top to bottom: 2, 1, 1, 2. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Warm village and golden wheat, then return to spare slate ruins; ending red gold and blue. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. In village alley an ordinary toy person kneels sharing food with a stray cat, neighbors repairing roof. Side view meant for callback.
+2. Farmers see water reach their field but east branch dry; Farmer 1 crosses old line on the map.
+3. Wide shot three farmers around map, Farmer 2 points at wheat strip, Farmer 1 asks, Farmer 3 shows revised bypass. Empty space over all three for balloons.
+4. Water reaches both farms and distant village through new channel, across a wheat strip, three friends with muddy tools; Farmer 1 smiles.
+5. Life holding blue in cloudy celestial ruins where Wisdom died; space for two short balloons.
+6. Life brings the three stones into same precise emblem; three colored beams just start, expression uncertain.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="revision-prompt">
+Use case: precise-object-edit. Image 1 is the exact original unlettered 1024×1536 LEGO comic art plate, 6 panels in four tiers. Image 2 is the gemstone design sheet; match its exact standalone blue shape and its exact upper combined emblem. Keep original registration and panel art outside the listed changes, no arrangement edits. 
+RAW third tier wide golden field success scene around y775–1070: remove the bright yellow three-pronged stone and necklace that were mistakenly drawn on the brown-curly-haired farmer's chest near x294 y1015; replace it with her same cream fabric and farmer straps. NO farmer has ANY divine stone here. Show a clearly readable fork in the completed narrow irrigation channel on the right half: the new branch runs through a narrow cut strip of their wheat toward the village as the other branch keeps watering a different wheat plot. Keep the three established scarf/hair designs, muddy tools, the village, silhouette and warm palette. 
+RAW bottom LEFT: the red-haired woman Life in ruins holds the ONE vivid blue reference stone; match the broad rounded left, tall left lobe, stepped right notch and flat foot instead of generic upright jewel around x320 y1412. Preserve her own face and scratches.
+RAW bottom RIGHT: in her two real one-piece LEGO C claws Life holds ONE fully interlocking emblem exactly like the TOP of Image 2, yellow three-pronged branch and internal stem on top, blue stepped piece lower left against the notched red rounded piece lower right, NO gaps between them apart from fine ink seam. The three beams JUST begin leaving the pieces upward, stop them well before any destination, only three short distinct luminous colored strokes directly above the emblem, keep her eyes and face completely clear. Remove the existing long vertical yellow beam hitting her forehead and long diagonals going out of the picture. Do not join into white, do not show where the beams travel. Life's expression uncertain, ruined sky and clothes remain. 
+Keep raw first two tiers (cat and kindness, failed map then three farmers' discussion) exactly the same, all other composition, temples and figure outlines. NO speech balloons, captions, text, or framing changes. Return exact 2:3 portrait art raster.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .speech { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .god-name { font-weight:800; }
+    #lettering .life-name { fill:#a4263d; }
+    #lettering .wisdom-name { fill:#1b5498; }
+    .panel-border { fill:none; stroke:#17202b; stroke-width:4; stroke-linejoin:round; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <image id="revision-art" width="1024" height="1536" href="art-story-v02.png" xlink:href="art-story-v02.png"/>
+        <filter id="soft-revision-edges" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="revision-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-revision-edges)">
+            <rect x="238" y="962" width="91" height="109" rx="9"/>
+            <rect x="605" y="783" width="409" height="290" rx="10"/>
+            <rect x="260" y="1325" width="134" height="193" rx="10"/>
+          </g>
+        </mask>
+        <clipPath id="revision-clip-1"><rect x="519" y="1083" width="495" height="445"/></clipPath>
+        <g id="native-art">
+          <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+          <use href="#revision-art" xlink:href="#revision-art" mask="url(#revision-mask)"/>
+          <use href="#revision-art" xlink:href="#revision-art" clip-path="url(#revision-clip-1)"/>
+        </g>
+        <path id="frame-1" d="M 559,12 H 1013 V 360 L 505,394 Z"/>
+        <clipPath id="crop-1"><use href="#frame-1" xlink:href="#frame-1"/></clipPath>
+        <path id="frame-2" d="M 11,12 H 544 L 489,395 L 11,372 Z"/>
+        <clipPath id="crop-2"><use href="#frame-2" xlink:href="#frame-2"/></clipPath>
+        <path id="frame-3" d="M 11,387 L 491,411 L 1013,373 V 752 L 11,771 Z"/>
+        <clipPath id="crop-3"><use href="#frame-3" xlink:href="#frame-3"/></clipPath>
+        <path id="frame-4" d="M 11,786 L 1013,766 V 1038 L 11,1080 Z"/>
+        <clipPath id="crop-4"><use href="#frame-4" xlink:href="#frame-4"/></clipPath>
+        <path id="frame-5" d="M 548,1069 L 1013,1052 V 1523 H 490 Z"/>
+        <clipPath id="crop-5"><use href="#frame-5" xlink:href="#frame-5"/></clipPath>
+        <path id="frame-6" d="M 11,1094 L 532,1070 L 473,1523 H 11 Z"/>
+        <clipPath id="crop-6"><use href="#frame-6" xlink:href="#frame-6"/></clipPath>
+      </defs>
+      <g id="panel-1" inkscape:groupmode="layer" inkscape:label="۱ · مهربانی">
+        <g clip-path="url(#crop-1)">
+          <svg x="505" y="12" width="508" height="382" viewBox="14 15 487 367" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-1" xlink:href="#frame-1" class="panel-border"/>
+      </g>
+      <g id="panel-2" inkscape:groupmode="layer" inkscape:label="۲ · راه اول">
+        <g clip-path="url(#crop-2)">
+          <svg x="11" y="12" width="533" height="383" viewBox="521 15 488 367" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-2" xlink:href="#frame-2" class="panel-border"/>
+      </g>
+      <g id="panel-3" inkscape:groupmode="layer" inkscape:label="۳ · راه تازه">
+        <g clip-path="url(#crop-3)">
+          <svg x="11" y="373" width="1002" height="398" viewBox="14 401 995 355" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-3" xlink:href="#frame-3" class="panel-border"/>
+      </g>
+      <g id="panel-4" inkscape:groupmode="layer" inkscape:label="۴ · آب به روستا می‌رسد">
+        <g clip-path="url(#crop-4)">
+          <svg x="11" y="766" width="1002" height="314" viewBox="14 775 995 290" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-4" xlink:href="#frame-4" class="panel-border"/>
+      </g>
+      <g id="panel-5" inkscape:groupmode="layer" inkscape:label="۵ · کافی نیست">
+        <g clip-path="url(#crop-5)">
+          <svg x="490" y="1052" width="523" height="471" viewBox="14 1085 486 433" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-5" xlink:href="#frame-5" class="panel-border"/>
+      </g>
+      <g id="panel-6" inkscape:groupmode="layer" inkscape:label="۶ · تلاش برای پیوند">
+        <g clip-path="url(#crop-6)">
+          <svg x="11" y="1070" width="521" height="453" viewBox="521 1085 488 433" preserveAspectRatio="xMidYMax slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-6" xlink:href="#frame-6" class="panel-border"/>
+      </g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <path class="speech" d="M 780,1150 Q 782,1160 764,1171 L 783,1172 Q 800,1161 796,1150 Z"/>
+      <g id="panel-2-line-1" inkscape:label="کشاورز اول">
+        <path class="speech" d="M 178,33 H 372 Q 393,33 393,54 V 60 Q 393,81 372,81 H 274 L 267,149 L 254,81 H 178 Q 157,81 157,60 V 54 Q 157,33 178,33 Z"/>
+        <text x="275" y="64.0" font-size="22">خب، جواب نداد.</text>
+      </g>
+      <g id="panel-3-line-1" inkscape:label="کشاورز دوم">
+        <path class="speech" d="M 726,395 H 973 Q 994,395 994,416 V 443 Q 994,464 973,464 H 837 L 822,500 L 817,464 H 726 Q 705,464 705,443 V 416 Q 705,395 726,395 Z"/>
+        <text x="849.5" y="423.8" font-size="21">یه بخش از محصول‌مون</text>
+        <text x="849.5" y="448.6" font-size="21">از دست می‌ره.</text>
+      </g>
+      <g id="panel-3-line-2" inkscape:label="کشاورز اول">
+        <path class="speech" d="M 388,422 H 656 Q 677,422 677,443 V 450 Q 677,471 656,471 H 545 L 535,490 L 525,471 H 388 Q 367,471 367,450 V 443 Q 367,422 388,422 Z"/>
+        <text x="522" y="453.2" font-size="21">ولی آب به روستا می‌رسه؟</text>
+      </g>
+      <g id="panel-3-line-3" inkscape:label="کشاورز سوم">
+        <path class="speech" d="M 51,416 H 280 Q 301,416 301,437 V 460 Q 301,481 280,481 H 254 L 253,494 L 234,481 H 51 Q 30,481 30,460 V 437 Q 30,416 51,416 Z"/>
+        <text x="165.5" y="442.8" font-size="21">اگه شیب رو درست</text>
+        <text x="165.5" y="467.6" font-size="21">دربیاریم.</text>
+      </g>
+      <g id="panel-5-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 771,1072 H 970 Q 991,1072 991,1093 V 1139 Q 991,1160 970,1160 H 771 Q 750,1160 750,1139 V 1093 Q 750,1072 771,1072 Z"/>
+        <text class="god-name life-name" x="870.5" y="1091" font-size="15">زندگی</text>
+        <text x="870.5" y="1120.3" font-size="21">این اونا رو</text>
+        <text x="870.5" y="1145.1" font-size="21">برنمی‌گردونه.</text>
+      </g>
+      <g id="panel-5-line-2" inkscape:label="زندگی">
+        <path class="speech" d="M 574,1159 H 776 Q 797,1159 797,1180 V 1214 Q 797,1235 776,1235 H 710 L 721,1255 L 690,1235 H 574 Q 553,1235 553,1214 V 1180 Q 553,1159 574,1159 Z"/>
+        <text x="675" y="1191.3" font-size="21">جلوی جنگ بعدی رو</text>
+        <text x="675" y="1216.1" font-size="21">هم نمی‌گیره.</text>
+      </g>
+      <g id="panel-6-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 57,1106 H 282 Q 303,1106 303,1127 V 1137 Q 303,1158 282,1158 H 231 L 228,1200 L 211,1158 H 57 Q 36,1158 36,1137 V 1127 Q 36,1106 57,1106 Z"/>
+        <text x="169.5" y="1139.0" font-size="22">باید درستش کنم.</text>
+      </g>
+    </g>
+  </g>
+</svg>

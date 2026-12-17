@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="420mm" height="594mm" viewBox="0 0 1400 1980" xml:lang="fa">
+  <title>سه سنگ · یک روز، با هم</title>
+  <desc>صفحه‌ی 8 کمیک سه سنگ. ترتیب خواندن از راست به چپ است.</desc>
+  <metadata id="illustration-prompt">
+Use case: illustration-story. Draw a complete professionally inked original four-color comic art plate for THE THREE STONES, story page 8. 2:3 portrait 1024 x 1536. Reference image #1 is the required exact panel layout and cropping guide. Preserve the positions and count of every frame, white paper margins and crisp narrow black panel borders; fill the pale interiors with illustrations. It has 5 frames and 4 tiers, with these numbers of frames from top to bottom: 1, 2, 1, 1. The reading order within each row is RIGHT to LEFT. Exactly one illustration per box; no additional boxes/insets. Image #2 is the definitive identical mini-figure costume and identity lineup: Life crimson hair, wine robes; Creation orange hair and cream-gold artisan; Wisdom white braids, luminous white eyes, blue robes, wooden staff; Farmers 1, 2, 3 respectively short orange hair and red scarf, curly hair and ochre clothes, dark hair and blue scarf. Do not have a farmer holding an unearned gemstone. Image #3 gives the precise stone silhouettes and combined emblem. Image #4 the story's line, paper and halftone style, not its plot or layout. Match its bold expressive drawn outlines, flat cel colors, vintage Ben-Day halftone, emotionally restrained faces, studded LEGO-brick surroundings and classic stylized toy C-shaped hands. Original fictional cartoon; entirely non-graphic. Color and mood: Slowed quiet, dusty ruins, restrained blue-gray and warm ivory, solemn and completely non-graphic. 
+Panel-by-panel, read RIGHT to LEFT within each row:
+1. Life kneels under arch rubble by Wisdom and presses red stone against his scuffed blue torso; weak glow, yellow beside her and blue still on nearby staff.
+2. Wisdom gently pushes red stone away, Life grieves.
+3. Life reconnects a little loose toy arm to Creation's blank minifigure and sets it next to Wisdom. Keep faces or silhouettes near panel bottom.
+4. Quiet close two-shot, Life and Wisdom exchange last words, sadness and affection. Leave upper third clear for three short balloons, keep faces below.
+5. Silent biggest panel: Wisdom still, staff empty, Life sets the three separate stones on flat masonry, their old home in ruins.
+Only illustration: absolutely no print or readable text, numbers, titles, credits, speech balloons, caption boxes, or watermarks. Later we typeset Persian ourselves. Reserve the upper or side blank areas of speaking panels using open sky, shadow, or architecture; keep important faces and stones away from upper quarter whenever possible. Every silent panel is full drawing. Faithful fixed panel geometry as in image #1.
+  </metadata>
+  <metadata id="revision-prompt">
+Use case: precise-object-edit. Image 1 is the exact current 1024×1536 unlettered comic art raster, 5 panels across 4 tiers. Image 2 is the matching stone sheet; its LOWER ROW gives exact standalone props. Image 3 shows the tiny inert blank cream LEGO figure made in the flashback (in the second row of that page), for the story callback. Local registered revisions only, keep all raw gutters, camera, scale, brushwork, faces and stage consistently aligned. This is the quiet aftermath of magical toy rubble, non-graphic. 
+Panel 1 wide top: Life kneels trying to help injured Wisdom. Change red in her claw near (413,280) to the exact notched red Life piece (round right lip, flat narrow foot, stepped left notch), with same faint red glow. Blue on the fork near (270,84) must match the broad blue stepped cloud shape with rounded high left lobe and lower right steps. Add the one missing yellow branch stone with three prongs and long stem resting beside Life within her reach on the flat floor near x515 y382, small and unobtrusive.
+Panel 2 RAW second row RIGHT: reference red in Life's hand near x685 y622, blue on staff x980 y466. Wisdom barely pushes away in a single one-piece open C grip, no human palm or fingers.
+Panel 3 RAW second row LEFT x10–503 y416–762: VERY IMPORTANT the full-size orange-haired Creation currently in the center of this frame is DEAD and must disappear. Replace him with ordinary background, and put the small inert unfinished blank cream minifigure (image 3) on the low masonry between kneeling red-haired Life on the left and injured seated Wisdom on the right, clearly miniature, blank round stud head, NO hair, NO face, NO clothes, NO necklace, NO yellow gem. Life gently clicks its loose little cream C-arm into its shoulder, a recognizable one-piece arm and hand; Wisdom slumps next to her and his bedside wooden staff still holds the single blue reference stone. Do not resurrect Creation.  
+Panel 4 wide third tier: completely REMOVE the THREE empty cream ovals and tails burned into the scene at approximately y776–928, reconstruct the blue-gray sky and behind them, NO new balloons or words. Make the same quiet two-shot READ RIGHT TO LEFT: crimson-haired female Life appears on the RIGHT of the image, and the blue-clad white-bearded Wisdom on the LEFT, both lower half, facing each other with sad expressions, keep their heads below y968, leave enough clear sky across top for editable lettering later. Never swap their identities. 
+Panel 5 bottom panorama: show Wisdom's claw limp, body gently slumped with eyes unlit/closed, beard recognizable. His wooden staff is empty. Life quietly sets RED, GOLD, and BLUE as three separate exact model-sheet stones on the slab around (492,1495), (561,1488), (634,1492); separate, no nested pieces, no magic glow. Red notch / three-pronged yellow with stem / stepped blue. Preserve rubble, ruined arch, sky, final framing. No speech bubbles, no captions or lettering anywhere. Keep image 1 original distinct camera details and no panel/title changes. Return whole 1024×1536 page raster.
+  </metadata>
+  <style>
+    #lettering text { fill:#17202b; font-family:Vazirmatn,"Noto Sans Arabic",sans-serif; font-weight:600; }
+    #lettering .speech { fill:#fffdf5; stroke:#17202b; stroke-width:2; stroke-linejoin:round; }
+    #lettering .god-name { font-weight:800; }
+    #lettering .life-name { fill:#a4263d; }
+    #lettering .wisdom-name { fill:#1b5498; }
+    .panel-border { fill:none; stroke:#17202b; stroke-width:4; stroke-linejoin:round; }
+  </style>
+  <rect width="1400" height="1980" fill="#fffdf5"/>
+  <g transform="translate(60 30) scale(1.25)">
+    <g id="artwork" inkscape:groupmode="layer" inkscape:label="تصویر">
+      <defs>
+        <image id="revision-art" width="1024" height="1536" href="art-story-v02.png" xlink:href="art-story-v02.png"/>
+        <filter id="soft-revision-edges" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+        <mask id="revision-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536">
+          <g fill="white" filter="url(#soft-revision-edges)">
+            <rect x="226" y="41" width="98" height="112" rx="8"/>
+            <rect x="367" y="240" width="103" height="95" rx="10"/>
+            <rect x="515" y="320" width="103" height="88" rx="9"/>
+            <rect x="936" y="419" width="85" height="96" rx="9"/>
+            <rect x="646" y="568" width="143" height="109" rx="9"/>
+          </g>
+        </mask>
+        <clipPath id="revision-clip-1"><rect x="13" y="419" width="487" height="342"/></clipPath>
+        <clipPath id="revision-clip-2"><rect x="12" y="774" width="1000" height="354"/></clipPath>
+        <clipPath id="revision-clip-3"><rect x="13" y="1137" width="1000" height="388"/></clipPath>
+        <g id="native-art">
+          <image width="1024" height="1536" href="art.png" xlink:href="art.png"/>
+          <use href="#revision-art" xlink:href="#revision-art" mask="url(#revision-mask)"/>
+          <use href="#revision-art" xlink:href="#revision-art" clip-path="url(#revision-clip-1)"/>
+          <use href="#revision-art" xlink:href="#revision-art" clip-path="url(#revision-clip-2)"/>
+          <use href="#revision-art" xlink:href="#revision-art" clip-path="url(#revision-clip-3)"/>
+        </g>
+        <path id="frame-1" d="M 11,12 H 1013 V 378 L 722,405 H 11 Z"/>
+        <clipPath id="crop-1"><use href="#frame-1" xlink:href="#frame-1"/></clipPath>
+        <path id="frame-2" d="M 565,420 H 722 L 1013,392 V 732 L 510,772 Z"/>
+        <clipPath id="crop-2"><use href="#frame-2" xlink:href="#frame-2"/></clipPath>
+        <path id="frame-3" d="M 11,421 L 548,420 L 495,773 L 11,754 Z"/>
+        <clipPath id="crop-3"><use href="#frame-3" xlink:href="#frame-3"/></clipPath>
+        <path id="frame-4" d="M 11,769 L 500,791 L 1013,748 V 1116 L 11,1138 Z"/>
+        <clipPath id="crop-4"><use href="#frame-4" xlink:href="#frame-4"/></clipPath>
+        <path id="frame-5" d="M 11,1153 L 1013,1131 V 1523 H 11 Z"/>
+        <clipPath id="crop-5"><use href="#frame-5" xlink:href="#frame-5"/></clipPath>
+      </defs>
+      <g id="panel-1" inkscape:groupmode="layer" inkscape:label="۱ · تلاش برای نجات">
+        <g clip-path="url(#crop-1)">
+          <svg x="11" y="12" width="1002" height="393" viewBox="14 15 995 387" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-1" xlink:href="#frame-1" class="panel-border"/>
+      </g>
+      <g id="panel-2" inkscape:groupmode="layer" inkscape:label="۲ · پس زدن سنگ">
+        <g clip-path="url(#crop-2)">
+          <svg x="510" y="392" width="503" height="380" viewBox="520 421 488 333" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-2" xlink:href="#frame-2" class="panel-border"/>
+      </g>
+      <g id="panel-3" inkscape:groupmode="layer" inkscape:label="۳ · آدمک ناتمام">
+        <g clip-path="url(#crop-3)">
+          <svg x="11" y="420" width="537" height="353" viewBox="14 421 484 335" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-3" xlink:href="#frame-3" class="panel-border"/>
+      </g>
+      <g id="panel-4" inkscape:groupmode="layer" inkscape:label="۴ · آخرین حرف‌ها">
+        <g clip-path="url(#crop-4)">
+          <svg x="11" y="748" width="1002" height="390" viewBox="14 776 995 347" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-4" xlink:href="#frame-4" class="panel-border"/>
+      </g>
+      <g id="panel-5" inkscape:groupmode="layer" inkscape:label="۵ · سه سنگ جدا">
+        <g clip-path="url(#crop-5)">
+          <svg x="11" y="1131" width="1002" height="392" viewBox="14 1140 995 379" preserveAspectRatio="xMidYMax slice" overflow="hidden">
+            <use href="#native-art" xlink:href="#native-art"/>
+          </svg>
+        </g>
+        <use href="#frame-5" xlink:href="#frame-5" class="panel-border"/>
+      </g>
+    </g>
+    <g id="lettering" inkscape:groupmode="layer" inkscape:label="بالن‌ها و متن فارسی" direction="rtl" text-anchor="middle">
+      <path class="speech" d="M 355,828 Q 373,828 392,832 V 846 Q 374,841 355,843 Z"/>
+      <g id="panel-1-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 575,62 H 859 Q 880,62 880,83 V 109 Q 880,130 859,130 H 596 L 547,177 L 576,130 H 575 Q 554,130 554,109 V 83 Q 554,62 575,62 Z"/>
+        <text class="god-name life-name" x="717" y="81" font-size="15">زندگی</text>
+        <text x="717" y="112.7" font-size="21">طاقت بیار… خواهش می‌کنم.</text>
+      </g>
+      <g id="panel-2-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 594,431 H 730 Q 751,431 751,452 V 461 Q 751,482 730,482 H 632 L 618,508 L 612,482 H 594 Q 573,482 573,461 V 452 Q 573,431 594,431 Z"/>
+        <text x="662" y="463.2" font-size="21">اینو نمی‌خواستم.</text>
+      </g>
+      <g id="panel-2-line-2" inkscape:label="خرد">
+        <path class="speech" d="M 773,467 H 858 Q 879,467 879,488 V 508 Q 879,529 858,529 H 856 L 865,537 L 836,529 H 773 Q 752,529 752,508 V 488 Q 752,467 773,467 Z"/>
+        <text class="god-name wisdom-name" x="815.5" y="486" font-size="15">خرد</text>
+        <text x="815.5" y="514.4" font-size="20">می‌دونم.</text>
+      </g>
+      <g id="panel-3-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 51,430 H 230 Q 251,430 251,451 V 471 Q 251,492 230,492 H 151 L 134,522 L 131,492 H 51 Q 30,492 30,471 V 451 Q 30,430 51,430 Z"/>
+        <text x="140.5" y="455.3" font-size="21">می‌تونستیم این کار رو</text>
+        <text x="140.5" y="480.1" font-size="21">با هم بکنیم.</text>
+      </g>
+      <g id="panel-3-line-2" inkscape:label="خرد">
+        <path class="speech" d="M 281,471 H 399 Q 420,471 420,492 V 500 Q 420,521 399,521 H 397 L 434,533 L 377,521 H 281 Q 260,521 260,500 V 492 Q 260,471 281,471 Z"/>
+        <text x="340" y="502.4" font-size="20">کردیم. یه بار.</text>
+      </g>
+      <g id="panel-4-line-1" inkscape:label="زندگی">
+        <path class="speech" d="M 708,770 H 972 Q 993,770 993,791 V 830 Q 993,851 972,851 H 754 L 766,914 L 734,851 H 708 Q 687,851 687,830 V 791 Q 687,770 708,770 Z"/>
+        <text x="840" y="804.8" font-size="21">وقتی همه‌چیز رو درست کردم…</text>
+        <text x="840" y="829.6" font-size="21">امیدوارم بفهمی.</text>
+      </g>
+      <g id="panel-4-line-2" inkscape:label="خرد">
+        <path class="speech" d="M 404,807 H 635 Q 656,807 656,828 V 844 Q 656,865 635,865 H 404 Q 383,865 383,844 V 828 Q 383,807 404,807 Z"/>
+        <text x="519.5" y="842.7" font-size="21">من تو رو می‌فهمم.</text>
+      </g>
+      <g id="panel-4-line-3" inkscape:label="خرد">
+        <path class="speech" d="M 48,803 H 342 Q 363,803 363,824 V 860 Q 363,881 342,881 H 284 L 309,925 L 264,881 H 48 Q 27,881 27,860 V 824 Q 27,803 48,803 Z"/>
+        <text x="195" y="836.3" font-size="21">فقط کاش تو هم اونا رو</text>
+        <text x="195" y="861.1" font-size="21">می‌فهمیدی.</text>
+      </g>
+    </g>
+  </g>
+</svg>
